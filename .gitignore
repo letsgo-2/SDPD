@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+/wandb/
+/images/
+*.log
+!data_preparation/prediction_model/logs_2026/*.log
+
+# Keep the packaged historical rl_runs/ examples trackable. Add newly
+# generated timestamp directories manually only when they are worth archiving.
+random_sampling_runs/
+
+# Predictor training creates many timestamped checkpoints; keep only selected
+# release checkpoints under pretrained_models/.
+data_preparation/prediction_model/runs/

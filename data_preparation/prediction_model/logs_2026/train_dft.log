@@ -1,0 +1,1376 @@
+wandb: Currently logged in as: yongkunyang11 (yongkunyang11-peking-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: creating run
+wandb: Tracking run with wandb version 0.22.0
+wandb: Run data is saved locally in /home/yangyongkun/molecule/MD_and_GD_as_char_based_model/data_preparation/prediction_model/wandb/run-20260517_231242-l0zoeqgq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run run-dft-ka_gnn
+wandb: ⭐️ View project at https://wandb.ai/yongkunyang11-peking-university/DFT_pretictor
+wandb: 🚀 View run at https://wandb.ai/yongkunyang11-peking-university/DFT_pretictor/runs/l0zoeqgq
+The code uses GPU...
+model_select: ka_gnn
+select_dataset: dft
+force_field: mmff
+encoder_atom: cgcnn
+encoder_bond: dim_14
+pooling: avg
+loss_sclect: l1
+grid_feat: 1
+num_layers: 4
+LR: 0.0001
+NUM_EPOCHS: 501
+batch_size: 128
+train_ratio: 0.8
+vali_ratio: 0.1
+test_ratio: 0.1
+iter: 1
+dataset was loaded!
+length of training set: 11331
+length of validation set: 1416
+length of testing set: 1417
+Checkpoints will be saved to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244
+Total parameters: 44006
+Epoch 1|Train Loss: 127.4469| Vali Loss:15.1350
+[I 260517 23:12:58 main:770] MAE: 1.03462
+Gap MAE (pred gap vs true): 1.03462 | Gap MAE (S1-T1 vs true): 0.93576 | Gap Consistency (S1-T1 vs pred gap): 0.44728
+Epoch [1], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch1_mae1.03462.pth
+-------------------------------------------------------
+epoch: 0
+best_MAE: 1.03462
+Epoch 2|Train Loss: 76.9864| Vali Loss:11.7001
+[I 260517 23:13:07 main:770] MAE: 0.67247
+Gap MAE (pred gap vs true): 0.67247 | Gap MAE (S1-T1 vs true): 0.64805 | Gap Consistency (S1-T1 vs pred gap): 0.36539
+Epoch [2], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch2_mae0.67247.pth
+Epoch 3|Train Loss: 66.6331| Vali Loss:10.2190
+[I 260517 23:13:16 main:770] MAE: 0.59783
+Gap MAE (pred gap vs true): 0.59783 | Gap MAE (S1-T1 vs true): 0.62637 | Gap Consistency (S1-T1 vs pred gap): 0.35143
+Epoch [3], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch3_mae0.59783.pth
+Epoch 4|Train Loss: 61.0304| Vali Loss:9.2351
+[I 260517 23:13:24 main:770] MAE: 0.56049
+Gap MAE (pred gap vs true): 0.56049 | Gap MAE (S1-T1 vs true): 0.52456 | Gap Consistency (S1-T1 vs pred gap): 0.28298
+Epoch [4], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch4_mae0.56049.pth
+Epoch 5|Train Loss: 57.7141| Vali Loss:8.0589
+[I 260517 23:13:34 main:770] MAE: 0.48748
+Gap MAE (pred gap vs true): 0.48748 | Gap MAE (S1-T1 vs true): 0.49049 | Gap Consistency (S1-T1 vs pred gap): 0.25914
+Epoch [5], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch5_mae0.48748.pth
+Epoch 6|Train Loss: 54.7282| Vali Loss:8.0229
+[I 260517 23:13:43 main:770] MAE: 0.47855
+Gap MAE (pred gap vs true): 0.47855 | Gap MAE (S1-T1 vs true): 0.43148 | Gap Consistency (S1-T1 vs pred gap): 0.25434
+Epoch [6], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch6_mae0.47855.pth
+Epoch 7|Train Loss: 51.8492| Vali Loss:7.1711
+[I 260517 23:13:52 main:770] MAE: 0.47195
+Gap MAE (pred gap vs true): 0.47195 | Gap MAE (S1-T1 vs true): 0.49482 | Gap Consistency (S1-T1 vs pred gap): 0.23024
+Epoch [7], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch7_mae0.47195.pth
+Epoch 8|Train Loss: 50.6145| Vali Loss:7.0844
+[I 260517 23:14:01 main:770] MAE: 0.40261
+Gap MAE (pred gap vs true): 0.40261 | Gap MAE (S1-T1 vs true): 0.39155 | Gap Consistency (S1-T1 vs pred gap): 0.21463
+Epoch [8], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch8_mae0.40261.pth
+Epoch 9|Train Loss: 47.5446| Vali Loss:6.7154
+Gap MAE (pred gap vs true): 0.40841 | Gap MAE (S1-T1 vs true): 0.39753 | Gap Consistency (S1-T1 vs pred gap): 0.19309
+Epoch 10|Train Loss: 47.0813| Vali Loss:6.4403
+[I 260517 23:14:18 main:770] MAE: 0.40191
+Gap MAE (pred gap vs true): 0.40191 | Gap MAE (S1-T1 vs true): 0.41595 | Gap Consistency (S1-T1 vs pred gap): 0.17890
+Epoch [10], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch10_mae0.40191.pth
+Epoch 11|Train Loss: 45.2076| Vali Loss:6.4234
+Gap MAE (pred gap vs true): 0.40903 | Gap MAE (S1-T1 vs true): 0.44069 | Gap Consistency (S1-T1 vs pred gap): 0.18364
+-------------------------------------------------------
+epoch: 10
+best_MAE: 0.40191
+Epoch 12|Train Loss: 43.7982| Vali Loss:5.9169
+[I 260517 23:14:36 main:770] MAE: 0.34875
+Gap MAE (pred gap vs true): 0.34875 | Gap MAE (S1-T1 vs true): 0.34054 | Gap Consistency (S1-T1 vs pred gap): 0.17393
+Epoch [12], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch12_mae0.34875.pth
+Epoch 13|Train Loss: 41.3829| Vali Loss:6.3333
+[I 260517 23:14:45 main:770] MAE: 0.33589
+Gap MAE (pred gap vs true): 0.33589 | Gap MAE (S1-T1 vs true): 0.34366 | Gap Consistency (S1-T1 vs pred gap): 0.15275
+Epoch [13], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch13_mae0.33589.pth
+Epoch 14|Train Loss: 40.0493| Vali Loss:5.6269
+Gap MAE (pred gap vs true): 0.40251 | Gap MAE (S1-T1 vs true): 0.39880 | Gap Consistency (S1-T1 vs pred gap): 0.16148
+Epoch 15|Train Loss: 41.2917| Vali Loss:5.7127
+Gap MAE (pred gap vs true): 0.38431 | Gap MAE (S1-T1 vs true): 0.33999 | Gap Consistency (S1-T1 vs pred gap): 0.16660
+Epoch 16|Train Loss: 39.2166| Vali Loss:5.7548
+Gap MAE (pred gap vs true): 0.33856 | Gap MAE (S1-T1 vs true): 0.34587 | Gap Consistency (S1-T1 vs pred gap): 0.15034
+Epoch 17|Train Loss: 37.7632| Vali Loss:5.4818
+Gap MAE (pred gap vs true): 0.33688 | Gap MAE (S1-T1 vs true): 0.33564 | Gap Consistency (S1-T1 vs pred gap): 0.13765
+Epoch 18|Train Loss: 36.4099| Vali Loss:5.0257
+[I 260517 23:15:29 main:770] MAE: 0.30252
+Gap MAE (pred gap vs true): 0.30252 | Gap MAE (S1-T1 vs true): 0.30028 | Gap Consistency (S1-T1 vs pred gap): 0.13454
+Epoch [18], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch18_mae0.30252.pth
+Epoch 19|Train Loss: 36.5282| Vali Loss:5.2657
+Gap MAE (pred gap vs true): 0.31645 | Gap MAE (S1-T1 vs true): 0.30690 | Gap Consistency (S1-T1 vs pred gap): 0.13024
+Epoch 20|Train Loss: 35.3896| Vali Loss:4.7497
+[I 260517 23:15:47 main:770] MAE: 0.29271
+Gap MAE (pred gap vs true): 0.29271 | Gap MAE (S1-T1 vs true): 0.28473 | Gap Consistency (S1-T1 vs pred gap): 0.11965
+Epoch [20], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch20_mae0.29271.pth
+Epoch 21|Train Loss: 35.0350| Vali Loss:5.0309
+Gap MAE (pred gap vs true): 0.30146 | Gap MAE (S1-T1 vs true): 0.30757 | Gap Consistency (S1-T1 vs pred gap): 0.11873
+-------------------------------------------------------
+epoch: 20
+best_MAE: 0.29271
+Epoch 22|Train Loss: 34.9025| Vali Loss:4.6587
+[I 260517 23:16:06 main:770] MAE: 0.27926
+Gap MAE (pred gap vs true): 0.27926 | Gap MAE (S1-T1 vs true): 0.27398 | Gap Consistency (S1-T1 vs pred gap): 0.12828
+Epoch [22], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch22_mae0.27926.pth
+Epoch 23|Train Loss: 33.3035| Vali Loss:4.5861
+[I 260517 23:16:15 main:770] MAE: 0.27472
+Gap MAE (pred gap vs true): 0.27472 | Gap MAE (S1-T1 vs true): 0.27684 | Gap Consistency (S1-T1 vs pred gap): 0.11100
+Epoch [23], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch23_mae0.27472.pth
+Epoch 24|Train Loss: 33.8758| Vali Loss:4.4195
+Gap MAE (pred gap vs true): 0.30944 | Gap MAE (S1-T1 vs true): 0.29012 | Gap Consistency (S1-T1 vs pred gap): 0.11268
+Epoch 25|Train Loss: 33.2938| Vali Loss:4.8644
+Gap MAE (pred gap vs true): 0.31151 | Gap MAE (S1-T1 vs true): 0.29894 | Gap Consistency (S1-T1 vs pred gap): 0.10073
+Epoch 26|Train Loss: 32.4779| Vali Loss:4.8522
+[I 260517 23:16:42 main:770] MAE: 0.25947
+Gap MAE (pred gap vs true): 0.25947 | Gap MAE (S1-T1 vs true): 0.26192 | Gap Consistency (S1-T1 vs pred gap): 0.10012
+Epoch [26], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch26_mae0.25947.pth
+Epoch 27|Train Loss: 32.0512| Vali Loss:4.1864
+Gap MAE (pred gap vs true): 0.26295 | Gap MAE (S1-T1 vs true): 0.26988 | Gap Consistency (S1-T1 vs pred gap): 0.09201
+Epoch 28|Train Loss: 31.8193| Vali Loss:4.5604
+Gap MAE (pred gap vs true): 0.27211 | Gap MAE (S1-T1 vs true): 0.27244 | Gap Consistency (S1-T1 vs pred gap): 0.08988
+Epoch 29|Train Loss: 31.6877| Vali Loss:4.2496
+Gap MAE (pred gap vs true): 0.26093 | Gap MAE (S1-T1 vs true): 0.25468 | Gap Consistency (S1-T1 vs pred gap): 0.08929
+Epoch 30|Train Loss: 30.4828| Vali Loss:4.3016
+Gap MAE (pred gap vs true): 0.26359 | Gap MAE (S1-T1 vs true): 0.26826 | Gap Consistency (S1-T1 vs pred gap): 0.08445
+Epoch 31|Train Loss: 30.2684| Vali Loss:4.0642
+[I 260517 23:17:27 main:770] MAE: 0.24315
+Gap MAE (pred gap vs true): 0.24315 | Gap MAE (S1-T1 vs true): 0.23361 | Gap Consistency (S1-T1 vs pred gap): 0.07744
+Epoch [31], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch31_mae0.24315.pth
+-------------------------------------------------------
+epoch: 30
+best_MAE: 0.24315
+Epoch 32|Train Loss: 30.8818| Vali Loss:3.9878
+[I 260517 23:17:36 main:770] MAE: 0.23022
+Gap MAE (pred gap vs true): 0.23022 | Gap MAE (S1-T1 vs true): 0.22824 | Gap Consistency (S1-T1 vs pred gap): 0.08190
+Epoch [32], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch32_mae0.23022.pth
+Epoch 33|Train Loss: 30.0671| Vali Loss:4.2134
+Gap MAE (pred gap vs true): 0.23721 | Gap MAE (S1-T1 vs true): 0.23343 | Gap Consistency (S1-T1 vs pred gap): 0.08110
+Epoch 34|Train Loss: 30.2941| Vali Loss:3.8332
+[I 260517 23:17:54 main:770] MAE: 0.22428
+Gap MAE (pred gap vs true): 0.22428 | Gap MAE (S1-T1 vs true): 0.22120 | Gap Consistency (S1-T1 vs pred gap): 0.07476
+Epoch [34], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch34_mae0.22428.pth
+Epoch 35|Train Loss: 29.6343| Vali Loss:3.9655
+Gap MAE (pred gap vs true): 0.24147 | Gap MAE (S1-T1 vs true): 0.23808 | Gap Consistency (S1-T1 vs pred gap): 0.07232
+Epoch 36|Train Loss: 28.8566| Vali Loss:3.7766
+Gap MAE (pred gap vs true): 0.23775 | Gap MAE (S1-T1 vs true): 0.23303 | Gap Consistency (S1-T1 vs pred gap): 0.08224
+Epoch 37|Train Loss: 28.5695| Vali Loss:3.6464
+Gap MAE (pred gap vs true): 0.24117 | Gap MAE (S1-T1 vs true): 0.24261 | Gap Consistency (S1-T1 vs pred gap): 0.07964
+Epoch 38|Train Loss: 28.3141| Vali Loss:4.2138
+Gap MAE (pred gap vs true): 0.26806 | Gap MAE (S1-T1 vs true): 0.25636 | Gap Consistency (S1-T1 vs pred gap): 0.08038
+Epoch 39|Train Loss: 28.1402| Vali Loss:3.6682
+[I 260517 23:18:40 main:770] MAE: 0.21870
+Gap MAE (pred gap vs true): 0.21870 | Gap MAE (S1-T1 vs true): 0.22153 | Gap Consistency (S1-T1 vs pred gap): 0.06763
+Epoch [39], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch39_mae0.21870.pth
+Epoch 40|Train Loss: 28.1298| Vali Loss:3.5653
+Gap MAE (pred gap vs true): 0.23010 | Gap MAE (S1-T1 vs true): 0.23039 | Gap Consistency (S1-T1 vs pred gap): 0.06176
+Epoch 41|Train Loss: 27.7719| Vali Loss:3.9797
+Gap MAE (pred gap vs true): 0.24109 | Gap MAE (S1-T1 vs true): 0.23636 | Gap Consistency (S1-T1 vs pred gap): 0.06778
+-------------------------------------------------------
+epoch: 40
+best_MAE: 0.2187
+Epoch 42|Train Loss: 27.7086| Vali Loss:3.7418
+Gap MAE (pred gap vs true): 0.22786 | Gap MAE (S1-T1 vs true): 0.22867 | Gap Consistency (S1-T1 vs pred gap): 0.06241
+Epoch 43|Train Loss: 27.6048| Vali Loss:3.9316
+Gap MAE (pred gap vs true): 0.22207 | Gap MAE (S1-T1 vs true): 0.22366 | Gap Consistency (S1-T1 vs pred gap): 0.06028
+Epoch 44|Train Loss: 27.8207| Vali Loss:4.3063
+Gap MAE (pred gap vs true): 0.23921 | Gap MAE (S1-T1 vs true): 0.24015 | Gap Consistency (S1-T1 vs pred gap): 0.09547
+Epoch 45|Train Loss: 27.5325| Vali Loss:3.7545
+Gap MAE (pred gap vs true): 0.22909 | Gap MAE (S1-T1 vs true): 0.22801 | Gap Consistency (S1-T1 vs pred gap): 0.05835
+Epoch 46|Train Loss: 26.9842| Vali Loss:3.8378
+Gap MAE (pred gap vs true): 0.22903 | Gap MAE (S1-T1 vs true): 0.22681 | Gap Consistency (S1-T1 vs pred gap): 0.05967
+Epoch 47|Train Loss: 27.1354| Vali Loss:4.2103
+Gap MAE (pred gap vs true): 0.22344 | Gap MAE (S1-T1 vs true): 0.22765 | Gap Consistency (S1-T1 vs pred gap): 0.06531
+Epoch 48|Train Loss: 28.1028| Vali Loss:4.0943
+Gap MAE (pred gap vs true): 0.24080 | Gap MAE (S1-T1 vs true): 0.24243 | Gap Consistency (S1-T1 vs pred gap): 0.05769
+Epoch 49|Train Loss: 27.3849| Vali Loss:3.6836
+Gap MAE (pred gap vs true): 0.22262 | Gap MAE (S1-T1 vs true): 0.21222 | Gap Consistency (S1-T1 vs pred gap): 0.06054
+Epoch 50|Train Loss: 25.9306| Vali Loss:3.4115
+[I 260517 23:20:19 main:770] MAE: 0.20845
+Gap MAE (pred gap vs true): 0.20845 | Gap MAE (S1-T1 vs true): 0.20338 | Gap Consistency (S1-T1 vs pred gap): 0.06388
+Epoch [50], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch50_mae0.20845.pth
+Epoch 51|Train Loss: 26.4511| Vali Loss:3.5295
+Gap MAE (pred gap vs true): 0.21253 | Gap MAE (S1-T1 vs true): 0.21211 | Gap Consistency (S1-T1 vs pred gap): 0.06617
+-------------------------------------------------------
+epoch: 50
+best_MAE: 0.20845
+Epoch 52|Train Loss: 25.6014| Vali Loss:3.9156
+Gap MAE (pred gap vs true): 0.22192 | Gap MAE (S1-T1 vs true): 0.22346 | Gap Consistency (S1-T1 vs pred gap): 0.05908
+Epoch 53|Train Loss: 25.9804| Vali Loss:3.3987
+Gap MAE (pred gap vs true): 0.21240 | Gap MAE (S1-T1 vs true): 0.21371 | Gap Consistency (S1-T1 vs pred gap): 0.05155
+Epoch 54|Train Loss: 25.6093| Vali Loss:3.2298
+Gap MAE (pred gap vs true): 0.20996 | Gap MAE (S1-T1 vs true): 0.21525 | Gap Consistency (S1-T1 vs pred gap): 0.05473
+Epoch 55|Train Loss: 26.2380| Vali Loss:3.3968
+Gap MAE (pred gap vs true): 0.22506 | Gap MAE (S1-T1 vs true): 0.22341 | Gap Consistency (S1-T1 vs pred gap): 0.05071
+Epoch 56|Train Loss: 25.5624| Vali Loss:3.7265
+Gap MAE (pred gap vs true): 0.23614 | Gap MAE (S1-T1 vs true): 0.23297 | Gap Consistency (S1-T1 vs pred gap): 0.04992
+Epoch 57|Train Loss: 25.2947| Vali Loss:3.5847
+Gap MAE (pred gap vs true): 0.22935 | Gap MAE (S1-T1 vs true): 0.22470 | Gap Consistency (S1-T1 vs pred gap): 0.04993
+Epoch 58|Train Loss: 25.1938| Vali Loss:3.4306
+[I 260517 23:21:31 main:770] MAE: 0.20532
+Gap MAE (pred gap vs true): 0.20532 | Gap MAE (S1-T1 vs true): 0.20778 | Gap Consistency (S1-T1 vs pred gap): 0.05507
+Epoch [58], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch58_mae0.20532.pth
+Epoch 59|Train Loss: 25.3948| Vali Loss:3.2977
+Gap MAE (pred gap vs true): 0.23021 | Gap MAE (S1-T1 vs true): 0.23203 | Gap Consistency (S1-T1 vs pred gap): 0.05054
+Epoch 60|Train Loss: 25.4498| Vali Loss:3.5225
+Gap MAE (pred gap vs true): 0.21657 | Gap MAE (S1-T1 vs true): 0.20892 | Gap Consistency (S1-T1 vs pred gap): 0.05151
+Epoch 61|Train Loss: 25.0294| Vali Loss:3.3519
+[I 260517 23:21:58 main:770] MAE: 0.19943
+Gap MAE (pred gap vs true): 0.19943 | Gap MAE (S1-T1 vs true): 0.19901 | Gap Consistency (S1-T1 vs pred gap): 0.04725
+Epoch [61], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch61_mae0.19943.pth
+-------------------------------------------------------
+epoch: 60
+best_MAE: 0.19943
+Epoch 62|Train Loss: 26.1097| Vali Loss:3.4184
+Gap MAE (pred gap vs true): 0.20098 | Gap MAE (S1-T1 vs true): 0.20353 | Gap Consistency (S1-T1 vs pred gap): 0.04827
+Epoch 63|Train Loss: 25.1899| Vali Loss:3.4994
+Gap MAE (pred gap vs true): 0.20440 | Gap MAE (S1-T1 vs true): 0.20485 | Gap Consistency (S1-T1 vs pred gap): 0.05467
+Epoch 64|Train Loss: 24.8317| Vali Loss:3.3940
+Gap MAE (pred gap vs true): 0.23801 | Gap MAE (S1-T1 vs true): 0.23486 | Gap Consistency (S1-T1 vs pred gap): 0.04318
+Epoch 65|Train Loss: 25.2346| Vali Loss:3.2140
+Gap MAE (pred gap vs true): 0.21348 | Gap MAE (S1-T1 vs true): 0.21085 | Gap Consistency (S1-T1 vs pred gap): 0.04911
+Epoch 66|Train Loss: 23.9355| Vali Loss:3.2130
+Gap MAE (pred gap vs true): 0.21272 | Gap MAE (S1-T1 vs true): 0.21763 | Gap Consistency (S1-T1 vs pred gap): 0.04501
+Epoch 67|Train Loss: 24.3188| Vali Loss:3.5352
+Gap MAE (pred gap vs true): 0.22109 | Gap MAE (S1-T1 vs true): 0.21591 | Gap Consistency (S1-T1 vs pred gap): 0.05132
+Epoch 68|Train Loss: 24.2009| Vali Loss:3.3027
+Gap MAE (pred gap vs true): 0.22317 | Gap MAE (S1-T1 vs true): 0.22611 | Gap Consistency (S1-T1 vs pred gap): 0.04276
+Epoch 69|Train Loss: 24.2583| Vali Loss:3.5490
+Gap MAE (pred gap vs true): 0.20833 | Gap MAE (S1-T1 vs true): 0.20723 | Gap Consistency (S1-T1 vs pred gap): 0.04326
+Epoch 70|Train Loss: 23.9872| Vali Loss:3.2320
+Gap MAE (pred gap vs true): 0.21552 | Gap MAE (S1-T1 vs true): 0.21833 | Gap Consistency (S1-T1 vs pred gap): 0.03881
+Epoch 71|Train Loss: 23.9720| Vali Loss:3.2727
+Gap MAE (pred gap vs true): 0.21249 | Gap MAE (S1-T1 vs true): 0.21114 | Gap Consistency (S1-T1 vs pred gap): 0.04656
+-------------------------------------------------------
+epoch: 70
+best_MAE: 0.19943
+Epoch 72|Train Loss: 24.7223| Vali Loss:3.1007
+[I 260517 23:23:37 main:770] MAE: 0.19879
+Gap MAE (pred gap vs true): 0.19879 | Gap MAE (S1-T1 vs true): 0.20157 | Gap Consistency (S1-T1 vs pred gap): 0.04480
+Epoch [72], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch72_mae0.19879.pth
+Epoch 73|Train Loss: 24.0421| Vali Loss:3.4183
+Gap MAE (pred gap vs true): 0.22959 | Gap MAE (S1-T1 vs true): 0.22775 | Gap Consistency (S1-T1 vs pred gap): 0.04547
+Epoch 74|Train Loss: 23.9530| Vali Loss:3.1496
+Gap MAE (pred gap vs true): 0.20439 | Gap MAE (S1-T1 vs true): 0.20220 | Gap Consistency (S1-T1 vs pred gap): 0.04137
+Epoch 75|Train Loss: 23.6586| Vali Loss:3.1435
+[I 260517 23:24:05 main:770] MAE: 0.19629
+Gap MAE (pred gap vs true): 0.19629 | Gap MAE (S1-T1 vs true): 0.19762 | Gap Consistency (S1-T1 vs pred gap): 0.04100
+Epoch [75], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch75_mae0.19629.pth
+Epoch 76|Train Loss: 23.9882| Vali Loss:3.1423
+Gap MAE (pred gap vs true): 0.20613 | Gap MAE (S1-T1 vs true): 0.20604 | Gap Consistency (S1-T1 vs pred gap): 0.04927
+Epoch 77|Train Loss: 24.5661| Vali Loss:3.7776
+Gap MAE (pred gap vs true): 0.22251 | Gap MAE (S1-T1 vs true): 0.22465 | Gap Consistency (S1-T1 vs pred gap): 0.03594
+Epoch 78|Train Loss: 23.8829| Vali Loss:3.1722
+Gap MAE (pred gap vs true): 0.20146 | Gap MAE (S1-T1 vs true): 0.20061 | Gap Consistency (S1-T1 vs pred gap): 0.03594
+Epoch 79|Train Loss: 23.6737| Vali Loss:4.1498
+Gap MAE (pred gap vs true): 0.21650 | Gap MAE (S1-T1 vs true): 0.21605 | Gap Consistency (S1-T1 vs pred gap): 0.03711
+Epoch 80|Train Loss: 23.5844| Vali Loss:3.2347
+Gap MAE (pred gap vs true): 0.20758 | Gap MAE (S1-T1 vs true): 0.20513 | Gap Consistency (S1-T1 vs pred gap): 0.04794
+Epoch 81|Train Loss: 22.9333| Vali Loss:3.4784
+Gap MAE (pred gap vs true): 0.20791 | Gap MAE (S1-T1 vs true): 0.20639 | Gap Consistency (S1-T1 vs pred gap): 0.04986
+-------------------------------------------------------
+epoch: 80
+best_MAE: 0.19629
+Epoch 82|Train Loss: 23.7570| Vali Loss:3.4756
+Gap MAE (pred gap vs true): 0.20916 | Gap MAE (S1-T1 vs true): 0.21194 | Gap Consistency (S1-T1 vs pred gap): 0.03634
+Epoch 83|Train Loss: 23.3251| Vali Loss:3.3432
+[I 260517 23:25:17 main:770] MAE: 0.19582
+Gap MAE (pred gap vs true): 0.19582 | Gap MAE (S1-T1 vs true): 0.19957 | Gap Consistency (S1-T1 vs pred gap): 0.04680
+Epoch [83], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch83_mae0.19582.pth
+Epoch 84|Train Loss: 24.0682| Vali Loss:3.3368
+Gap MAE (pred gap vs true): 0.21733 | Gap MAE (S1-T1 vs true): 0.21755 | Gap Consistency (S1-T1 vs pred gap): 0.03478
+Epoch 85|Train Loss: 23.4630| Vali Loss:3.0482
+[I 260517 23:25:35 main:770] MAE: 0.19326
+Gap MAE (pred gap vs true): 0.19326 | Gap MAE (S1-T1 vs true): 0.19531 | Gap Consistency (S1-T1 vs pred gap): 0.03648
+Epoch [85], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch85_mae0.19326.pth
+Epoch 86|Train Loss: 23.3025| Vali Loss:3.3342
+Gap MAE (pred gap vs true): 0.20190 | Gap MAE (S1-T1 vs true): 0.20453 | Gap Consistency (S1-T1 vs pred gap): 0.03342
+Epoch 87|Train Loss: 23.2918| Vali Loss:3.5666
+Gap MAE (pred gap vs true): 0.21432 | Gap MAE (S1-T1 vs true): 0.21378 | Gap Consistency (S1-T1 vs pred gap): 0.03366
+Epoch 88|Train Loss: 22.8519| Vali Loss:3.6474
+[I 260517 23:26:02 main:770] MAE: 0.19032
+Gap MAE (pred gap vs true): 0.19032 | Gap MAE (S1-T1 vs true): 0.19597 | Gap Consistency (S1-T1 vs pred gap): 0.03881
+Epoch [88], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch88_mae0.19032.pth
+Epoch 89|Train Loss: 23.0164| Vali Loss:3.2231
+Gap MAE (pred gap vs true): 0.20900 | Gap MAE (S1-T1 vs true): 0.21183 | Gap Consistency (S1-T1 vs pred gap): 0.03795
+Epoch 90|Train Loss: 23.0209| Vali Loss:3.0833
+Gap MAE (pred gap vs true): 0.19553 | Gap MAE (S1-T1 vs true): 0.19436 | Gap Consistency (S1-T1 vs pred gap): 0.03520
+Epoch 91|Train Loss: 22.9488| Vali Loss:3.0044
+Gap MAE (pred gap vs true): 0.20167 | Gap MAE (S1-T1 vs true): 0.20211 | Gap Consistency (S1-T1 vs pred gap): 0.04130
+-------------------------------------------------------
+epoch: 90
+best_MAE: 0.19032
+Epoch 92|Train Loss: 23.0202| Vali Loss:3.5512
+[I 260517 23:26:39 main:770] MAE: 0.18624
+Gap MAE (pred gap vs true): 0.18624 | Gap MAE (S1-T1 vs true): 0.18808 | Gap Consistency (S1-T1 vs pred gap): 0.03681
+Epoch [92], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch92_mae0.18624.pth
+Epoch 93|Train Loss: 22.9425| Vali Loss:3.0149
+[I 260517 23:26:48 main:770] MAE: 0.18393
+Gap MAE (pred gap vs true): 0.18393 | Gap MAE (S1-T1 vs true): 0.18669 | Gap Consistency (S1-T1 vs pred gap): 0.03465
+Epoch [93], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch93_mae0.18393.pth
+Epoch 94|Train Loss: 22.7962| Vali Loss:3.1091
+Gap MAE (pred gap vs true): 0.20159 | Gap MAE (S1-T1 vs true): 0.20308 | Gap Consistency (S1-T1 vs pred gap): 0.03323
+Epoch 95|Train Loss: 22.2864| Vali Loss:3.4246
+Gap MAE (pred gap vs true): 0.20166 | Gap MAE (S1-T1 vs true): 0.20309 | Gap Consistency (S1-T1 vs pred gap): 0.03612
+Epoch 96|Train Loss: 22.3593| Vali Loss:3.2886
+Gap MAE (pred gap vs true): 0.19867 | Gap MAE (S1-T1 vs true): 0.20276 | Gap Consistency (S1-T1 vs pred gap): 0.03495
+Epoch 97|Train Loss: 22.4487| Vali Loss:3.2038
+Gap MAE (pred gap vs true): 0.20423 | Gap MAE (S1-T1 vs true): 0.20600 | Gap Consistency (S1-T1 vs pred gap): 0.03390
+Epoch 98|Train Loss: 22.2628| Vali Loss:3.0026
+Gap MAE (pred gap vs true): 0.19689 | Gap MAE (S1-T1 vs true): 0.19691 | Gap Consistency (S1-T1 vs pred gap): 0.03117
+Epoch 99|Train Loss: 22.7011| Vali Loss:2.9887
+Gap MAE (pred gap vs true): 0.20856 | Gap MAE (S1-T1 vs true): 0.20668 | Gap Consistency (S1-T1 vs pred gap): 0.03013
+Epoch 100|Train Loss: 22.0872| Vali Loss:3.0589
+Gap MAE (pred gap vs true): 0.19793 | Gap MAE (S1-T1 vs true): 0.19771 | Gap Consistency (S1-T1 vs pred gap): 0.03279
+Epoch 101|Train Loss: 22.5704| Vali Loss:3.5500
+Gap MAE (pred gap vs true): 0.22373 | Gap MAE (S1-T1 vs true): 0.22484 | Gap Consistency (S1-T1 vs pred gap): 0.03815
+-------------------------------------------------------
+epoch: 100
+best_MAE: 0.18393
+Epoch 102|Train Loss: 22.3709| Vali Loss:3.1417
+Gap MAE (pred gap vs true): 0.19177 | Gap MAE (S1-T1 vs true): 0.19413 | Gap Consistency (S1-T1 vs pred gap): 0.03197
+Epoch 103|Train Loss: 22.2351| Vali Loss:3.4890
+Gap MAE (pred gap vs true): 0.20273 | Gap MAE (S1-T1 vs true): 0.20732 | Gap Consistency (S1-T1 vs pred gap): 0.04039
+Epoch 104|Train Loss: 22.8076| Vali Loss:2.8881
+Gap MAE (pred gap vs true): 0.19865 | Gap MAE (S1-T1 vs true): 0.20190 | Gap Consistency (S1-T1 vs pred gap): 0.03515
+Epoch 105|Train Loss: 21.8531| Vali Loss:3.0920
+Gap MAE (pred gap vs true): 0.20731 | Gap MAE (S1-T1 vs true): 0.21263 | Gap Consistency (S1-T1 vs pred gap): 0.03063
+Epoch 106|Train Loss: 21.8653| Vali Loss:2.8386
+Gap MAE (pred gap vs true): 0.19406 | Gap MAE (S1-T1 vs true): 0.19705 | Gap Consistency (S1-T1 vs pred gap): 0.03205
+Epoch 107|Train Loss: 21.9540| Vali Loss:3.0940
+Gap MAE (pred gap vs true): 0.19784 | Gap MAE (S1-T1 vs true): 0.20129 | Gap Consistency (S1-T1 vs pred gap): 0.03482
+Epoch 108|Train Loss: 22.4036| Vali Loss:2.9719
+Gap MAE (pred gap vs true): 0.19771 | Gap MAE (S1-T1 vs true): 0.20212 | Gap Consistency (S1-T1 vs pred gap): 0.03217
+Epoch 109|Train Loss: 21.6744| Vali Loss:3.0057
+Gap MAE (pred gap vs true): 0.19636 | Gap MAE (S1-T1 vs true): 0.19907 | Gap Consistency (S1-T1 vs pred gap): 0.03216
+Epoch 110|Train Loss: 21.7286| Vali Loss:3.0876
+Gap MAE (pred gap vs true): 0.20506 | Gap MAE (S1-T1 vs true): 0.20644 | Gap Consistency (S1-T1 vs pred gap): 0.03374
+Epoch 111|Train Loss: 21.7397| Vali Loss:2.8676
+Gap MAE (pred gap vs true): 0.19238 | Gap MAE (S1-T1 vs true): 0.19349 | Gap Consistency (S1-T1 vs pred gap): 0.03056
+-------------------------------------------------------
+epoch: 110
+best_MAE: 0.18393
+Epoch 112|Train Loss: 21.8122| Vali Loss:3.2603
+Gap MAE (pred gap vs true): 0.19273 | Gap MAE (S1-T1 vs true): 0.19379 | Gap Consistency (S1-T1 vs pred gap): 0.03054
+Epoch 113|Train Loss: 21.6933| Vali Loss:2.8214
+Gap MAE (pred gap vs true): 0.18835 | Gap MAE (S1-T1 vs true): 0.19128 | Gap Consistency (S1-T1 vs pred gap): 0.02819
+Epoch 114|Train Loss: 21.6140| Vali Loss:2.9565
+Gap MAE (pred gap vs true): 0.19032 | Gap MAE (S1-T1 vs true): 0.19137 | Gap Consistency (S1-T1 vs pred gap): 0.03071
+Epoch 115|Train Loss: 21.8202| Vali Loss:2.9650
+Gap MAE (pred gap vs true): 0.19237 | Gap MAE (S1-T1 vs true): 0.19410 | Gap Consistency (S1-T1 vs pred gap): 0.02736
+Epoch 116|Train Loss: 21.2718| Vali Loss:2.8993
+[I 260517 23:30:15 main:770] MAE: 0.18311
+Gap MAE (pred gap vs true): 0.18311 | Gap MAE (S1-T1 vs true): 0.18729 | Gap Consistency (S1-T1 vs pred gap): 0.02930
+Epoch [116], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch116_mae0.18311.pth
+Epoch 117|Train Loss: 21.4846| Vali Loss:2.9344
+Gap MAE (pred gap vs true): 0.19836 | Gap MAE (S1-T1 vs true): 0.20133 | Gap Consistency (S1-T1 vs pred gap): 0.02606
+Epoch 118|Train Loss: 21.2053| Vali Loss:2.8676
+Gap MAE (pred gap vs true): 0.19307 | Gap MAE (S1-T1 vs true): 0.19373 | Gap Consistency (S1-T1 vs pred gap): 0.02574
+Epoch 119|Train Loss: 21.0073| Vali Loss:2.9088
+Gap MAE (pred gap vs true): 0.19370 | Gap MAE (S1-T1 vs true): 0.19704 | Gap Consistency (S1-T1 vs pred gap): 0.02975
+Epoch 120|Train Loss: 21.0884| Vali Loss:3.1313
+Gap MAE (pred gap vs true): 0.19876 | Gap MAE (S1-T1 vs true): 0.20283 | Gap Consistency (S1-T1 vs pred gap): 0.03191
+Epoch 121|Train Loss: 20.7831| Vali Loss:2.8720
+Gap MAE (pred gap vs true): 0.19559 | Gap MAE (S1-T1 vs true): 0.20060 | Gap Consistency (S1-T1 vs pred gap): 0.02751
+-------------------------------------------------------
+epoch: 120
+best_MAE: 0.18311
+Epoch 122|Train Loss: 21.7226| Vali Loss:2.7245
+[I 260517 23:31:09 main:770] MAE: 0.18081
+Gap MAE (pred gap vs true): 0.18081 | Gap MAE (S1-T1 vs true): 0.18454 | Gap Consistency (S1-T1 vs pred gap): 0.03184
+Epoch [122], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch122_mae0.18081.pth
+Epoch 123|Train Loss: 21.2957| Vali Loss:2.9432
+Gap MAE (pred gap vs true): 0.20074 | Gap MAE (S1-T1 vs true): 0.20222 | Gap Consistency (S1-T1 vs pred gap): 0.02920
+Epoch 124|Train Loss: 21.5619| Vali Loss:2.8326
+Gap MAE (pred gap vs true): 0.18454 | Gap MAE (S1-T1 vs true): 0.18915 | Gap Consistency (S1-T1 vs pred gap): 0.02827
+Epoch 125|Train Loss: 21.3526| Vali Loss:2.7332
+Gap MAE (pred gap vs true): 0.18827 | Gap MAE (S1-T1 vs true): 0.19041 | Gap Consistency (S1-T1 vs pred gap): 0.02991
+Epoch 126|Train Loss: 21.0432| Vali Loss:2.9647
+Gap MAE (pred gap vs true): 0.18653 | Gap MAE (S1-T1 vs true): 0.18822 | Gap Consistency (S1-T1 vs pred gap): 0.02915
+Epoch 127|Train Loss: 21.0013| Vali Loss:2.9452
+Gap MAE (pred gap vs true): 0.18643 | Gap MAE (S1-T1 vs true): 0.18808 | Gap Consistency (S1-T1 vs pred gap): 0.02395
+Epoch 128|Train Loss: 21.0902| Vali Loss:2.6694
+Gap MAE (pred gap vs true): 0.19107 | Gap MAE (S1-T1 vs true): 0.19280 | Gap Consistency (S1-T1 vs pred gap): 0.02592
+Epoch 129|Train Loss: 21.0350| Vali Loss:2.8273
+Gap MAE (pred gap vs true): 0.18705 | Gap MAE (S1-T1 vs true): 0.19246 | Gap Consistency (S1-T1 vs pred gap): 0.03908
+Epoch 130|Train Loss: 21.2092| Vali Loss:3.1159
+Gap MAE (pred gap vs true): 0.19667 | Gap MAE (S1-T1 vs true): 0.19900 | Gap Consistency (S1-T1 vs pred gap): 0.02768
+Epoch 131|Train Loss: 21.0140| Vali Loss:2.9227
+Gap MAE (pred gap vs true): 0.18636 | Gap MAE (S1-T1 vs true): 0.19012 | Gap Consistency (S1-T1 vs pred gap): 0.02597
+-------------------------------------------------------
+epoch: 130
+best_MAE: 0.18081
+Epoch 132|Train Loss: 21.0023| Vali Loss:2.7536
+Gap MAE (pred gap vs true): 0.18853 | Gap MAE (S1-T1 vs true): 0.18878 | Gap Consistency (S1-T1 vs pred gap): 0.02589
+Epoch 133|Train Loss: 20.5241| Vali Loss:3.0172
+[I 260517 23:32:48 main:770] MAE: 0.17452
+Gap MAE (pred gap vs true): 0.17452 | Gap MAE (S1-T1 vs true): 0.17686 | Gap Consistency (S1-T1 vs pred gap): 0.02537
+Epoch [133], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch133_mae0.17452.pth
+Epoch 134|Train Loss: 20.8612| Vali Loss:2.9051
+Gap MAE (pred gap vs true): 0.17803 | Gap MAE (S1-T1 vs true): 0.18211 | Gap Consistency (S1-T1 vs pred gap): 0.02716
+Epoch 135|Train Loss: 20.5645| Vali Loss:2.7324
+Gap MAE (pred gap vs true): 0.18304 | Gap MAE (S1-T1 vs true): 0.18563 | Gap Consistency (S1-T1 vs pred gap): 0.02579
+Epoch 136|Train Loss: 20.4099| Vali Loss:3.2121
+Gap MAE (pred gap vs true): 0.19125 | Gap MAE (S1-T1 vs true): 0.19325 | Gap Consistency (S1-T1 vs pred gap): 0.02970
+Epoch 137|Train Loss: 20.7807| Vali Loss:2.9904
+Gap MAE (pred gap vs true): 0.18888 | Gap MAE (S1-T1 vs true): 0.19033 | Gap Consistency (S1-T1 vs pred gap): 0.02564
+Epoch 138|Train Loss: 21.3900| Vali Loss:3.0276
+Gap MAE (pred gap vs true): 0.20686 | Gap MAE (S1-T1 vs true): 0.20517 | Gap Consistency (S1-T1 vs pred gap): 0.02532
+Epoch 139|Train Loss: 20.8038| Vali Loss:2.9068
+Gap MAE (pred gap vs true): 0.18089 | Gap MAE (S1-T1 vs true): 0.18282 | Gap Consistency (S1-T1 vs pred gap): 0.02599
+Epoch 140|Train Loss: 20.4200| Vali Loss:2.9520
+Gap MAE (pred gap vs true): 0.18605 | Gap MAE (S1-T1 vs true): 0.18854 | Gap Consistency (S1-T1 vs pred gap): 0.02572
+Epoch 141|Train Loss: 20.8763| Vali Loss:2.6145
+Gap MAE (pred gap vs true): 0.17856 | Gap MAE (S1-T1 vs true): 0.18094 | Gap Consistency (S1-T1 vs pred gap): 0.02393
+-------------------------------------------------------
+epoch: 140
+best_MAE: 0.17452
+Epoch 142|Train Loss: 20.3368| Vali Loss:2.9080
+Gap MAE (pred gap vs true): 0.18203 | Gap MAE (S1-T1 vs true): 0.18533 | Gap Consistency (S1-T1 vs pred gap): 0.02476
+Epoch 143|Train Loss: 20.6091| Vali Loss:2.8215
+Gap MAE (pred gap vs true): 0.18214 | Gap MAE (S1-T1 vs true): 0.18317 | Gap Consistency (S1-T1 vs pred gap): 0.02260
+Epoch 144|Train Loss: 20.3113| Vali Loss:2.6832
+Gap MAE (pred gap vs true): 0.19191 | Gap MAE (S1-T1 vs true): 0.19373 | Gap Consistency (S1-T1 vs pred gap): 0.02555
+Epoch 145|Train Loss: 20.6665| Vali Loss:2.7860
+Gap MAE (pred gap vs true): 0.18549 | Gap MAE (S1-T1 vs true): 0.18625 | Gap Consistency (S1-T1 vs pred gap): 0.02270
+Epoch 146|Train Loss: 20.5459| Vali Loss:2.7344
+Gap MAE (pred gap vs true): 0.18378 | Gap MAE (S1-T1 vs true): 0.18558 | Gap Consistency (S1-T1 vs pred gap): 0.02555
+Epoch 147|Train Loss: 20.0084| Vali Loss:2.8748
+Gap MAE (pred gap vs true): 0.18363 | Gap MAE (S1-T1 vs true): 0.18585 | Gap Consistency (S1-T1 vs pred gap): 0.02376
+Epoch 148|Train Loss: 20.7023| Vali Loss:2.5941
+Gap MAE (pred gap vs true): 0.18286 | Gap MAE (S1-T1 vs true): 0.18371 | Gap Consistency (S1-T1 vs pred gap): 0.02464
+Epoch 149|Train Loss: 20.4340| Vali Loss:2.6341
+Gap MAE (pred gap vs true): 0.18802 | Gap MAE (S1-T1 vs true): 0.19140 | Gap Consistency (S1-T1 vs pred gap): 0.02603
+Epoch 150|Train Loss: 20.0235| Vali Loss:2.8609
+Gap MAE (pred gap vs true): 0.18562 | Gap MAE (S1-T1 vs true): 0.18704 | Gap Consistency (S1-T1 vs pred gap): 0.02446
+Epoch 151|Train Loss: 19.9593| Vali Loss:3.1837
+Gap MAE (pred gap vs true): 0.18338 | Gap MAE (S1-T1 vs true): 0.18630 | Gap Consistency (S1-T1 vs pred gap): 0.02246
+-------------------------------------------------------
+epoch: 150
+best_MAE: 0.17452
+Epoch 152|Train Loss: 19.9320| Vali Loss:2.7687
+Gap MAE (pred gap vs true): 0.19713 | Gap MAE (S1-T1 vs true): 0.19877 | Gap Consistency (S1-T1 vs pred gap): 0.02218
+Epoch 153|Train Loss: 20.5702| Vali Loss:2.6780
+Gap MAE (pred gap vs true): 0.18502 | Gap MAE (S1-T1 vs true): 0.18723 | Gap Consistency (S1-T1 vs pred gap): 0.02162
+Epoch 154|Train Loss: 19.8947| Vali Loss:2.5993
+[I 260517 23:35:56 main:770] MAE: 0.17334
+Gap MAE (pred gap vs true): 0.17334 | Gap MAE (S1-T1 vs true): 0.17471 | Gap Consistency (S1-T1 vs pred gap): 0.02244
+Epoch [154], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch154_mae0.17334.pth
+Epoch 155|Train Loss: 19.8474| Vali Loss:2.7882
+Gap MAE (pred gap vs true): 0.19102 | Gap MAE (S1-T1 vs true): 0.19242 | Gap Consistency (S1-T1 vs pred gap): 0.02132
+Epoch 156|Train Loss: 20.1474| Vali Loss:2.5734
+Gap MAE (pred gap vs true): 0.18242 | Gap MAE (S1-T1 vs true): 0.18571 | Gap Consistency (S1-T1 vs pred gap): 0.02678
+Epoch 157|Train Loss: 20.1981| Vali Loss:2.9013
+Gap MAE (pred gap vs true): 0.17941 | Gap MAE (S1-T1 vs true): 0.17985 | Gap Consistency (S1-T1 vs pred gap): 0.02255
+Epoch 158|Train Loss: 20.0657| Vali Loss:2.8627
+Gap MAE (pred gap vs true): 0.19403 | Gap MAE (S1-T1 vs true): 0.19572 | Gap Consistency (S1-T1 vs pred gap): 0.02560
+Epoch 159|Train Loss: 20.0157| Vali Loss:2.5393
+Gap MAE (pred gap vs true): 0.17763 | Gap MAE (S1-T1 vs true): 0.18037 | Gap Consistency (S1-T1 vs pred gap): 0.02215
+Epoch 160|Train Loss: 19.9445| Vali Loss:2.8893
+Gap MAE (pred gap vs true): 0.18491 | Gap MAE (S1-T1 vs true): 0.18505 | Gap Consistency (S1-T1 vs pred gap): 0.02498
+Epoch 161|Train Loss: 20.2965| Vali Loss:2.6885
+Gap MAE (pred gap vs true): 0.18331 | Gap MAE (S1-T1 vs true): 0.18474 | Gap Consistency (S1-T1 vs pred gap): 0.02715
+-------------------------------------------------------
+epoch: 160
+best_MAE: 0.17334
+Epoch 162|Train Loss: 19.8615| Vali Loss:2.7109
+Gap MAE (pred gap vs true): 0.17763 | Gap MAE (S1-T1 vs true): 0.18076 | Gap Consistency (S1-T1 vs pred gap): 0.02720
+Epoch 163|Train Loss: 19.8601| Vali Loss:2.6606
+Gap MAE (pred gap vs true): 0.17431 | Gap MAE (S1-T1 vs true): 0.17596 | Gap Consistency (S1-T1 vs pred gap): 0.02539
+Epoch 164|Train Loss: 19.5646| Vali Loss:2.8627
+Gap MAE (pred gap vs true): 0.18629 | Gap MAE (S1-T1 vs true): 0.18549 | Gap Consistency (S1-T1 vs pred gap): 0.02232
+Epoch 165|Train Loss: 20.5637| Vali Loss:2.9901
+Gap MAE (pred gap vs true): 0.18874 | Gap MAE (S1-T1 vs true): 0.19485 | Gap Consistency (S1-T1 vs pred gap): 0.03119
+Epoch 166|Train Loss: 20.2821| Vali Loss:2.6588
+Gap MAE (pred gap vs true): 0.17696 | Gap MAE (S1-T1 vs true): 0.17752 | Gap Consistency (S1-T1 vs pred gap): 0.02409
+Epoch 167|Train Loss: 19.7794| Vali Loss:2.6037
+Gap MAE (pred gap vs true): 0.17548 | Gap MAE (S1-T1 vs true): 0.17684 | Gap Consistency (S1-T1 vs pred gap): 0.02179
+Epoch 168|Train Loss: 19.9914| Vali Loss:2.6336
+Gap MAE (pred gap vs true): 0.18533 | Gap MAE (S1-T1 vs true): 0.18571 | Gap Consistency (S1-T1 vs pred gap): 0.02098
+Epoch 169|Train Loss: 20.0915| Vali Loss:2.6840
+Gap MAE (pred gap vs true): 0.17610 | Gap MAE (S1-T1 vs true): 0.17725 | Gap Consistency (S1-T1 vs pred gap): 0.02281
+Epoch 170|Train Loss: 19.8093| Vali Loss:2.5500
+[I 260517 23:38:21 main:770] MAE: 0.16685
+Gap MAE (pred gap vs true): 0.16685 | Gap MAE (S1-T1 vs true): 0.17044 | Gap Consistency (S1-T1 vs pred gap): 0.02365
+Epoch [170], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch170_mae0.16685.pth
+Epoch 171|Train Loss: 19.4613| Vali Loss:2.5917
+Gap MAE (pred gap vs true): 0.19912 | Gap MAE (S1-T1 vs true): 0.20053 | Gap Consistency (S1-T1 vs pred gap): 0.02238
+-------------------------------------------------------
+epoch: 170
+best_MAE: 0.16685
+Epoch 172|Train Loss: 19.7686| Vali Loss:2.8106
+Gap MAE (pred gap vs true): 0.18390 | Gap MAE (S1-T1 vs true): 0.18297 | Gap Consistency (S1-T1 vs pred gap): 0.01772
+Epoch 173|Train Loss: 19.1834| Vali Loss:2.5459
+Gap MAE (pred gap vs true): 0.17537 | Gap MAE (S1-T1 vs true): 0.17671 | Gap Consistency (S1-T1 vs pred gap): 0.02165
+Epoch 174|Train Loss: 19.3315| Vali Loss:2.7518
+Gap MAE (pred gap vs true): 0.19226 | Gap MAE (S1-T1 vs true): 0.19140 | Gap Consistency (S1-T1 vs pred gap): 0.02128
+Epoch 175|Train Loss: 19.8717| Vali Loss:2.6551
+Gap MAE (pred gap vs true): 0.18802 | Gap MAE (S1-T1 vs true): 0.18940 | Gap Consistency (S1-T1 vs pred gap): 0.01945
+Epoch 176|Train Loss: 19.3640| Vali Loss:2.7831
+Gap MAE (pred gap vs true): 0.18720 | Gap MAE (S1-T1 vs true): 0.18922 | Gap Consistency (S1-T1 vs pred gap): 0.02349
+Epoch 177|Train Loss: 19.3474| Vali Loss:2.7153
+Gap MAE (pred gap vs true): 0.18284 | Gap MAE (S1-T1 vs true): 0.18484 | Gap Consistency (S1-T1 vs pred gap): 0.02267
+Epoch 178|Train Loss: 19.6157| Vali Loss:2.5325
+Gap MAE (pred gap vs true): 0.17828 | Gap MAE (S1-T1 vs true): 0.17898 | Gap Consistency (S1-T1 vs pred gap): 0.02060
+Epoch 179|Train Loss: 19.4540| Vali Loss:2.5682
+Gap MAE (pred gap vs true): 0.17316 | Gap MAE (S1-T1 vs true): 0.17496 | Gap Consistency (S1-T1 vs pred gap): 0.02501
+Epoch 180|Train Loss: 19.6666| Vali Loss:2.6015
+Gap MAE (pred gap vs true): 0.18311 | Gap MAE (S1-T1 vs true): 0.18548 | Gap Consistency (S1-T1 vs pred gap): 0.02001
+Epoch 181|Train Loss: 19.0989| Vali Loss:2.7119
+Gap MAE (pred gap vs true): 0.17053 | Gap MAE (S1-T1 vs true): 0.17206 | Gap Consistency (S1-T1 vs pred gap): 0.01951
+-------------------------------------------------------
+epoch: 180
+best_MAE: 0.16685
+Epoch 182|Train Loss: 19.5519| Vali Loss:2.7380
+Gap MAE (pred gap vs true): 0.18117 | Gap MAE (S1-T1 vs true): 0.18224 | Gap Consistency (S1-T1 vs pred gap): 0.02156
+Epoch 183|Train Loss: 18.9603| Vali Loss:2.5520
+Gap MAE (pred gap vs true): 0.17439 | Gap MAE (S1-T1 vs true): 0.17581 | Gap Consistency (S1-T1 vs pred gap): 0.02465
+Epoch 184|Train Loss: 19.0472| Vali Loss:2.6777
+Gap MAE (pred gap vs true): 0.18145 | Gap MAE (S1-T1 vs true): 0.18245 | Gap Consistency (S1-T1 vs pred gap): 0.01940
+Epoch 185|Train Loss: 19.3373| Vali Loss:2.6475
+Gap MAE (pred gap vs true): 0.18391 | Gap MAE (S1-T1 vs true): 0.18247 | Gap Consistency (S1-T1 vs pred gap): 0.02173
+Epoch 186|Train Loss: 19.3204| Vali Loss:2.8029
+Gap MAE (pred gap vs true): 0.18501 | Gap MAE (S1-T1 vs true): 0.18718 | Gap Consistency (S1-T1 vs pred gap): 0.02394
+Epoch 187|Train Loss: 19.5203| Vali Loss:2.4244
+Gap MAE (pred gap vs true): 0.16974 | Gap MAE (S1-T1 vs true): 0.17115 | Gap Consistency (S1-T1 vs pred gap): 0.01866
+Epoch 188|Train Loss: 18.8066| Vali Loss:2.4612
+Gap MAE (pred gap vs true): 0.18128 | Gap MAE (S1-T1 vs true): 0.18193 | Gap Consistency (S1-T1 vs pred gap): 0.01859
+Epoch 189|Train Loss: 19.2325| Vali Loss:2.7386
+Gap MAE (pred gap vs true): 0.18027 | Gap MAE (S1-T1 vs true): 0.18160 | Gap Consistency (S1-T1 vs pred gap): 0.02195
+Epoch 190|Train Loss: 19.0122| Vali Loss:2.5480
+Gap MAE (pred gap vs true): 0.17951 | Gap MAE (S1-T1 vs true): 0.18072 | Gap Consistency (S1-T1 vs pred gap): 0.01896
+Epoch 191|Train Loss: 18.8609| Vali Loss:2.4559
+Gap MAE (pred gap vs true): 0.18406 | Gap MAE (S1-T1 vs true): 0.18581 | Gap Consistency (S1-T1 vs pred gap): 0.01817
+-------------------------------------------------------
+epoch: 190
+best_MAE: 0.16685
+Epoch 192|Train Loss: 19.2453| Vali Loss:2.6790
+Gap MAE (pred gap vs true): 0.18878 | Gap MAE (S1-T1 vs true): 0.18788 | Gap Consistency (S1-T1 vs pred gap): 0.01750
+Epoch 193|Train Loss: 18.9470| Vali Loss:2.6872
+Gap MAE (pred gap vs true): 0.17998 | Gap MAE (S1-T1 vs true): 0.18066 | Gap Consistency (S1-T1 vs pred gap): 0.01966
+Epoch 194|Train Loss: 19.0256| Vali Loss:2.6060
+Gap MAE (pred gap vs true): 0.18085 | Gap MAE (S1-T1 vs true): 0.17862 | Gap Consistency (S1-T1 vs pred gap): 0.02571
+Epoch 195|Train Loss: 18.8374| Vali Loss:2.6493
+Gap MAE (pred gap vs true): 0.17513 | Gap MAE (S1-T1 vs true): 0.17709 | Gap Consistency (S1-T1 vs pred gap): 0.01882
+Epoch 196|Train Loss: 18.9555| Vali Loss:2.6929
+Gap MAE (pred gap vs true): 0.17298 | Gap MAE (S1-T1 vs true): 0.17262 | Gap Consistency (S1-T1 vs pred gap): 0.02179
+Epoch 197|Train Loss: 19.0335| Vali Loss:2.6096
+Gap MAE (pred gap vs true): 0.18313 | Gap MAE (S1-T1 vs true): 0.18395 | Gap Consistency (S1-T1 vs pred gap): 0.02020
+Epoch 198|Train Loss: 19.3970| Vali Loss:2.6442
+Gap MAE (pred gap vs true): 0.17406 | Gap MAE (S1-T1 vs true): 0.17384 | Gap Consistency (S1-T1 vs pred gap): 0.01940
+Epoch 199|Train Loss: 19.4930| Vali Loss:2.8363
+Gap MAE (pred gap vs true): 0.18199 | Gap MAE (S1-T1 vs true): 0.18302 | Gap Consistency (S1-T1 vs pred gap): 0.01797
+Epoch 200|Train Loss: 18.6947| Vali Loss:2.5873
+Gap MAE (pred gap vs true): 0.18107 | Gap MAE (S1-T1 vs true): 0.18099 | Gap Consistency (S1-T1 vs pred gap): 0.02081
+Epoch 201|Train Loss: 18.9180| Vali Loss:2.7316
+Gap MAE (pred gap vs true): 0.17430 | Gap MAE (S1-T1 vs true): 0.17589 | Gap Consistency (S1-T1 vs pred gap): 0.01852
+-------------------------------------------------------
+epoch: 200
+best_MAE: 0.16685
+Epoch 202|Train Loss: 18.8509| Vali Loss:2.9417
+Gap MAE (pred gap vs true): 0.17736 | Gap MAE (S1-T1 vs true): 0.17770 | Gap Consistency (S1-T1 vs pred gap): 0.01864
+Epoch 203|Train Loss: 18.8647| Vali Loss:2.6937
+Gap MAE (pred gap vs true): 0.17659 | Gap MAE (S1-T1 vs true): 0.17707 | Gap Consistency (S1-T1 vs pred gap): 0.02069
+Epoch 204|Train Loss: 18.9891| Vali Loss:2.7550
+Gap MAE (pred gap vs true): 0.19879 | Gap MAE (S1-T1 vs true): 0.19600 | Gap Consistency (S1-T1 vs pred gap): 0.01775
+Epoch 205|Train Loss: 18.6252| Vali Loss:2.3582
+Gap MAE (pred gap vs true): 0.17089 | Gap MAE (S1-T1 vs true): 0.17152 | Gap Consistency (S1-T1 vs pred gap): 0.01929
+Epoch 206|Train Loss: 18.6471| Vali Loss:2.7599
+Gap MAE (pred gap vs true): 0.18049 | Gap MAE (S1-T1 vs true): 0.18144 | Gap Consistency (S1-T1 vs pred gap): 0.01927
+Epoch 207|Train Loss: 18.8657| Vali Loss:2.6640
+Gap MAE (pred gap vs true): 0.17845 | Gap MAE (S1-T1 vs true): 0.17839 | Gap Consistency (S1-T1 vs pred gap): 0.01907
+Epoch 208|Train Loss: 19.1985| Vali Loss:2.4362
+Gap MAE (pred gap vs true): 0.18319 | Gap MAE (S1-T1 vs true): 0.18411 | Gap Consistency (S1-T1 vs pred gap): 0.01985
+Epoch 209|Train Loss: 18.8400| Vali Loss:2.4780
+Gap MAE (pred gap vs true): 0.17386 | Gap MAE (S1-T1 vs true): 0.17360 | Gap Consistency (S1-T1 vs pred gap): 0.01975
+Epoch 210|Train Loss: 18.8756| Vali Loss:2.5652
+Gap MAE (pred gap vs true): 0.18266 | Gap MAE (S1-T1 vs true): 0.18249 | Gap Consistency (S1-T1 vs pred gap): 0.01749
+Epoch 211|Train Loss: 18.3232| Vali Loss:2.5339
+Gap MAE (pred gap vs true): 0.17758 | Gap MAE (S1-T1 vs true): 0.17835 | Gap Consistency (S1-T1 vs pred gap): 0.01774
+-------------------------------------------------------
+epoch: 210
+best_MAE: 0.16685
+Epoch 212|Train Loss: 18.2176| Vali Loss:2.3531
+Gap MAE (pred gap vs true): 0.16765 | Gap MAE (S1-T1 vs true): 0.16958 | Gap Consistency (S1-T1 vs pred gap): 0.01978
+Epoch 213|Train Loss: 18.6429| Vali Loss:2.6235
+Gap MAE (pred gap vs true): 0.17208 | Gap MAE (S1-T1 vs true): 0.17219 | Gap Consistency (S1-T1 vs pred gap): 0.01517
+Epoch 214|Train Loss: 18.5472| Vali Loss:2.4349
+Gap MAE (pred gap vs true): 0.17388 | Gap MAE (S1-T1 vs true): 0.17569 | Gap Consistency (S1-T1 vs pred gap): 0.01679
+Epoch 215|Train Loss: 18.6201| Vali Loss:2.4880
+Gap MAE (pred gap vs true): 0.17339 | Gap MAE (S1-T1 vs true): 0.17495 | Gap Consistency (S1-T1 vs pred gap): 0.01921
+Epoch 216|Train Loss: 18.6402| Vali Loss:2.5200
+Gap MAE (pred gap vs true): 0.17171 | Gap MAE (S1-T1 vs true): 0.17325 | Gap Consistency (S1-T1 vs pred gap): 0.01735
+Epoch 217|Train Loss: 18.7106| Vali Loss:2.6546
+Gap MAE (pred gap vs true): 0.17306 | Gap MAE (S1-T1 vs true): 0.17418 | Gap Consistency (S1-T1 vs pred gap): 0.01687
+Epoch 218|Train Loss: 18.9272| Vali Loss:2.2814
+Gap MAE (pred gap vs true): 0.17524 | Gap MAE (S1-T1 vs true): 0.17635 | Gap Consistency (S1-T1 vs pred gap): 0.01719
+Epoch 219|Train Loss: 18.2815| Vali Loss:2.7289
+Gap MAE (pred gap vs true): 0.17351 | Gap MAE (S1-T1 vs true): 0.17269 | Gap Consistency (S1-T1 vs pred gap): 0.01754
+Epoch 220|Train Loss: 18.6231| Vali Loss:2.6925
+Gap MAE (pred gap vs true): 0.18420 | Gap MAE (S1-T1 vs true): 0.18400 | Gap Consistency (S1-T1 vs pred gap): 0.01924
+Epoch 221|Train Loss: 18.8062| Vali Loss:2.7069
+Gap MAE (pred gap vs true): 0.17121 | Gap MAE (S1-T1 vs true): 0.17157 | Gap Consistency (S1-T1 vs pred gap): 0.01746
+-------------------------------------------------------
+epoch: 220
+best_MAE: 0.16685
+Epoch 222|Train Loss: 18.4940| Vali Loss:2.4964
+Gap MAE (pred gap vs true): 0.17093 | Gap MAE (S1-T1 vs true): 0.17055 | Gap Consistency (S1-T1 vs pred gap): 0.01690
+Epoch 223|Train Loss: 18.7625| Vali Loss:2.6651
+Gap MAE (pred gap vs true): 0.17292 | Gap MAE (S1-T1 vs true): 0.17305 | Gap Consistency (S1-T1 vs pred gap): 0.02270
+Epoch 224|Train Loss: 18.6798| Vali Loss:2.4911
+Gap MAE (pred gap vs true): 0.17906 | Gap MAE (S1-T1 vs true): 0.18013 | Gap Consistency (S1-T1 vs pred gap): 0.01840
+Epoch 225|Train Loss: 18.5909| Vali Loss:2.4825
+Gap MAE (pred gap vs true): 0.16900 | Gap MAE (S1-T1 vs true): 0.17006 | Gap Consistency (S1-T1 vs pred gap): 0.01848
+Epoch 226|Train Loss: 18.4494| Vali Loss:2.8882
+Gap MAE (pred gap vs true): 0.18061 | Gap MAE (S1-T1 vs true): 0.18075 | Gap Consistency (S1-T1 vs pred gap): 0.01523
+Epoch 227|Train Loss: 18.6054| Vali Loss:2.3755
+Gap MAE (pred gap vs true): 0.16990 | Gap MAE (S1-T1 vs true): 0.16928 | Gap Consistency (S1-T1 vs pred gap): 0.01662
+Epoch 228|Train Loss: 18.4900| Vali Loss:2.8176
+Gap MAE (pred gap vs true): 0.18196 | Gap MAE (S1-T1 vs true): 0.18154 | Gap Consistency (S1-T1 vs pred gap): 0.01710
+Epoch 229|Train Loss: 17.9475| Vali Loss:2.4854
+Gap MAE (pred gap vs true): 0.17078 | Gap MAE (S1-T1 vs true): 0.17100 | Gap Consistency (S1-T1 vs pred gap): 0.01988
+Epoch 230|Train Loss: 17.9726| Vali Loss:2.4826
+Gap MAE (pred gap vs true): 0.19386 | Gap MAE (S1-T1 vs true): 0.19315 | Gap Consistency (S1-T1 vs pred gap): 0.01617
+Epoch 231|Train Loss: 18.3678| Vali Loss:2.4416
+Gap MAE (pred gap vs true): 0.17687 | Gap MAE (S1-T1 vs true): 0.17776 | Gap Consistency (S1-T1 vs pred gap): 0.01705
+-------------------------------------------------------
+epoch: 230
+best_MAE: 0.16685
+Epoch 232|Train Loss: 18.2089| Vali Loss:2.5343
+Gap MAE (pred gap vs true): 0.17849 | Gap MAE (S1-T1 vs true): 0.17932 | Gap Consistency (S1-T1 vs pred gap): 0.01537
+Epoch 233|Train Loss: 18.8033| Vali Loss:2.5840
+Gap MAE (pred gap vs true): 0.17319 | Gap MAE (S1-T1 vs true): 0.17420 | Gap Consistency (S1-T1 vs pred gap): 0.01562
+Epoch 234|Train Loss: 18.2809| Vali Loss:2.4486
+Gap MAE (pred gap vs true): 0.18283 | Gap MAE (S1-T1 vs true): 0.18306 | Gap Consistency (S1-T1 vs pred gap): 0.01885
+Epoch 235|Train Loss: 18.1163| Vali Loss:2.7304
+Gap MAE (pred gap vs true): 0.17638 | Gap MAE (S1-T1 vs true): 0.17542 | Gap Consistency (S1-T1 vs pred gap): 0.01432
+Epoch 236|Train Loss: 18.6544| Vali Loss:2.3611
+Gap MAE (pred gap vs true): 0.17017 | Gap MAE (S1-T1 vs true): 0.17066 | Gap Consistency (S1-T1 vs pred gap): 0.01672
+Epoch 237|Train Loss: 18.1335| Vali Loss:2.4969
+Gap MAE (pred gap vs true): 0.16896 | Gap MAE (S1-T1 vs true): 0.16964 | Gap Consistency (S1-T1 vs pred gap): 0.01786
+Epoch 238|Train Loss: 18.0508| Vali Loss:2.4322
+Gap MAE (pred gap vs true): 0.17182 | Gap MAE (S1-T1 vs true): 0.17209 | Gap Consistency (S1-T1 vs pred gap): 0.01576
+Epoch 239|Train Loss: 17.9138| Vali Loss:2.3841
+Gap MAE (pred gap vs true): 0.16849 | Gap MAE (S1-T1 vs true): 0.16980 | Gap Consistency (S1-T1 vs pred gap): 0.01735
+Epoch 240|Train Loss: 18.3212| Vali Loss:2.3894
+Gap MAE (pred gap vs true): 0.17530 | Gap MAE (S1-T1 vs true): 0.17505 | Gap Consistency (S1-T1 vs pred gap): 0.01717
+Epoch 241|Train Loss: 17.9220| Vali Loss:2.4944
+Gap MAE (pred gap vs true): 0.17034 | Gap MAE (S1-T1 vs true): 0.17067 | Gap Consistency (S1-T1 vs pred gap): 0.01550
+-------------------------------------------------------
+epoch: 240
+best_MAE: 0.16685
+Epoch 242|Train Loss: 18.0655| Vali Loss:2.3958
+Gap MAE (pred gap vs true): 0.17344 | Gap MAE (S1-T1 vs true): 0.17284 | Gap Consistency (S1-T1 vs pred gap): 0.01558
+Epoch 243|Train Loss: 17.9212| Vali Loss:2.5479
+Gap MAE (pred gap vs true): 0.17770 | Gap MAE (S1-T1 vs true): 0.17790 | Gap Consistency (S1-T1 vs pred gap): 0.01621
+Epoch 244|Train Loss: 18.1500| Vali Loss:2.4155
+[I 260517 23:49:39 main:770] MAE: 0.16506
+Gap MAE (pred gap vs true): 0.16506 | Gap MAE (S1-T1 vs true): 0.16611 | Gap Consistency (S1-T1 vs pred gap): 0.01972
+Epoch [244], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch244_mae0.16506.pth
+Epoch 245|Train Loss: 18.1153| Vali Loss:2.5179
+Gap MAE (pred gap vs true): 0.17191 | Gap MAE (S1-T1 vs true): 0.17257 | Gap Consistency (S1-T1 vs pred gap): 0.01955
+Epoch 246|Train Loss: 18.6444| Vali Loss:2.4564
+[I 260517 23:49:57 main:770] MAE: 0.16479
+Gap MAE (pred gap vs true): 0.16479 | Gap MAE (S1-T1 vs true): 0.16645 | Gap Consistency (S1-T1 vs pred gap): 0.01915
+Epoch [246], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch246_mae0.16479.pth
+Epoch 247|Train Loss: 18.1323| Vali Loss:2.4953
+Gap MAE (pred gap vs true): 0.17923 | Gap MAE (S1-T1 vs true): 0.17655 | Gap Consistency (S1-T1 vs pred gap): 0.01692
+Epoch 248|Train Loss: 18.0699| Vali Loss:2.4221
+[I 260517 23:50:15 main:770] MAE: 0.16259
+Gap MAE (pred gap vs true): 0.16259 | Gap MAE (S1-T1 vs true): 0.16160 | Gap Consistency (S1-T1 vs pred gap): 0.01601
+Epoch [248], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch248_mae0.16259.pth
+Epoch 249|Train Loss: 17.9742| Vali Loss:2.4581
+Gap MAE (pred gap vs true): 0.16854 | Gap MAE (S1-T1 vs true): 0.16911 | Gap Consistency (S1-T1 vs pred gap): 0.01412
+Epoch 250|Train Loss: 17.9016| Vali Loss:2.4074
+Gap MAE (pred gap vs true): 0.17278 | Gap MAE (S1-T1 vs true): 0.17247 | Gap Consistency (S1-T1 vs pred gap): 0.01592
+Epoch 251|Train Loss: 18.3354| Vali Loss:2.4934
+Gap MAE (pred gap vs true): 0.16376 | Gap MAE (S1-T1 vs true): 0.16462 | Gap Consistency (S1-T1 vs pred gap): 0.01745
+-------------------------------------------------------
+epoch: 250
+best_MAE: 0.16259
+Epoch 252|Train Loss: 17.8471| Vali Loss:2.3662
+Gap MAE (pred gap vs true): 0.17690 | Gap MAE (S1-T1 vs true): 0.17662 | Gap Consistency (S1-T1 vs pred gap): 0.01485
+Epoch 253|Train Loss: 17.7743| Vali Loss:2.4739
+Gap MAE (pred gap vs true): 0.17449 | Gap MAE (S1-T1 vs true): 0.17399 | Gap Consistency (S1-T1 vs pred gap): 0.01427
+Epoch 254|Train Loss: 18.0216| Vali Loss:2.7401
+Gap MAE (pred gap vs true): 0.18456 | Gap MAE (S1-T1 vs true): 0.18333 | Gap Consistency (S1-T1 vs pred gap): 0.01627
+Epoch 255|Train Loss: 18.3192| Vali Loss:2.4879
+Gap MAE (pred gap vs true): 0.17178 | Gap MAE (S1-T1 vs true): 0.17175 | Gap Consistency (S1-T1 vs pred gap): 0.01893
+Epoch 256|Train Loss: 18.0108| Vali Loss:2.5831
+Gap MAE (pred gap vs true): 0.16394 | Gap MAE (S1-T1 vs true): 0.16194 | Gap Consistency (S1-T1 vs pred gap): 0.01860
+Epoch 257|Train Loss: 18.3604| Vali Loss:2.5811
+Gap MAE (pred gap vs true): 0.17133 | Gap MAE (S1-T1 vs true): 0.17150 | Gap Consistency (S1-T1 vs pred gap): 0.01397
+Epoch 258|Train Loss: 18.1750| Vali Loss:2.4981
+Gap MAE (pred gap vs true): 0.17427 | Gap MAE (S1-T1 vs true): 0.17359 | Gap Consistency (S1-T1 vs pred gap): 0.01750
+Epoch 259|Train Loss: 17.6218| Vali Loss:2.4307
+Gap MAE (pred gap vs true): 0.18135 | Gap MAE (S1-T1 vs true): 0.18087 | Gap Consistency (S1-T1 vs pred gap): 0.01344
+Epoch 260|Train Loss: 17.8096| Vali Loss:2.4155
+Gap MAE (pred gap vs true): 0.16323 | Gap MAE (S1-T1 vs true): 0.16493 | Gap Consistency (S1-T1 vs pred gap): 0.01572
+Epoch 261|Train Loss: 17.7689| Vali Loss:2.3905
+Gap MAE (pred gap vs true): 0.16845 | Gap MAE (S1-T1 vs true): 0.16732 | Gap Consistency (S1-T1 vs pred gap): 0.01552
+-------------------------------------------------------
+epoch: 260
+best_MAE: 0.16259
+Epoch 262|Train Loss: 17.8822| Vali Loss:2.3792
+Gap MAE (pred gap vs true): 0.16828 | Gap MAE (S1-T1 vs true): 0.16794 | Gap Consistency (S1-T1 vs pred gap): 0.01484
+Epoch 263|Train Loss: 17.6405| Vali Loss:2.4357
+Gap MAE (pred gap vs true): 0.16325 | Gap MAE (S1-T1 vs true): 0.16361 | Gap Consistency (S1-T1 vs pred gap): 0.01639
+Epoch 264|Train Loss: 17.8524| Vali Loss:2.2999
+Gap MAE (pred gap vs true): 0.16388 | Gap MAE (S1-T1 vs true): 0.16347 | Gap Consistency (S1-T1 vs pred gap): 0.01476
+Epoch 265|Train Loss: 17.6695| Vali Loss:2.4200
+Gap MAE (pred gap vs true): 0.16928 | Gap MAE (S1-T1 vs true): 0.16899 | Gap Consistency (S1-T1 vs pred gap): 0.01629
+Epoch 266|Train Loss: 17.5133| Vali Loss:2.5786
+Gap MAE (pred gap vs true): 0.17588 | Gap MAE (S1-T1 vs true): 0.17543 | Gap Consistency (S1-T1 vs pred gap): 0.01588
+Epoch 267|Train Loss: 18.1956| Vali Loss:2.4341
+Gap MAE (pred gap vs true): 0.16839 | Gap MAE (S1-T1 vs true): 0.16809 | Gap Consistency (S1-T1 vs pred gap): 0.01440
+Epoch 268|Train Loss: 17.6791| Vali Loss:2.4422
+Gap MAE (pred gap vs true): 0.18170 | Gap MAE (S1-T1 vs true): 0.18193 | Gap Consistency (S1-T1 vs pred gap): 0.01497
+Epoch 269|Train Loss: 17.6944| Vali Loss:2.3845
+Gap MAE (pred gap vs true): 0.16992 | Gap MAE (S1-T1 vs true): 0.17011 | Gap Consistency (S1-T1 vs pred gap): 0.01273
+Epoch 270|Train Loss: 17.6860| Vali Loss:2.3643
+Gap MAE (pred gap vs true): 0.17086 | Gap MAE (S1-T1 vs true): 0.17067 | Gap Consistency (S1-T1 vs pred gap): 0.01515
+Epoch 271|Train Loss: 17.4939| Vali Loss:2.4568
+Gap MAE (pred gap vs true): 0.16915 | Gap MAE (S1-T1 vs true): 0.16831 | Gap Consistency (S1-T1 vs pred gap): 0.01532
+-------------------------------------------------------
+epoch: 270
+best_MAE: 0.16259
+Epoch 272|Train Loss: 17.5611| Vali Loss:2.6653
+Gap MAE (pred gap vs true): 0.16640 | Gap MAE (S1-T1 vs true): 0.16516 | Gap Consistency (S1-T1 vs pred gap): 0.01345
+Epoch 273|Train Loss: 17.3446| Vali Loss:2.2638
+[I 260517 23:54:03 main:770] MAE: 0.15919
+Gap MAE (pred gap vs true): 0.15919 | Gap MAE (S1-T1 vs true): 0.15989 | Gap Consistency (S1-T1 vs pred gap): 0.01345
+Epoch [273], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch273_mae0.15919.pth
+Epoch 274|Train Loss: 17.3253| Vali Loss:2.3898
+Gap MAE (pred gap vs true): 0.16412 | Gap MAE (S1-T1 vs true): 0.16260 | Gap Consistency (S1-T1 vs pred gap): 0.01712
+Epoch 275|Train Loss: 17.6979| Vali Loss:2.3121
+Gap MAE (pred gap vs true): 0.15994 | Gap MAE (S1-T1 vs true): 0.15997 | Gap Consistency (S1-T1 vs pred gap): 0.01655
+Epoch 276|Train Loss: 17.5702| Vali Loss:2.8352
+Gap MAE (pred gap vs true): 0.16458 | Gap MAE (S1-T1 vs true): 0.16414 | Gap Consistency (S1-T1 vs pred gap): 0.01339
+Epoch 277|Train Loss: 18.0690| Vali Loss:2.6931
+Gap MAE (pred gap vs true): 0.17600 | Gap MAE (S1-T1 vs true): 0.17423 | Gap Consistency (S1-T1 vs pred gap): 0.01483
+Epoch 278|Train Loss: 17.7895| Vali Loss:2.4619
+Gap MAE (pred gap vs true): 0.17228 | Gap MAE (S1-T1 vs true): 0.17028 | Gap Consistency (S1-T1 vs pred gap): 0.01458
+Epoch 279|Train Loss: 17.5254| Vali Loss:2.5457
+Gap MAE (pred gap vs true): 0.16564 | Gap MAE (S1-T1 vs true): 0.16612 | Gap Consistency (S1-T1 vs pred gap): 0.01222
+Epoch 280|Train Loss: 17.3928| Vali Loss:2.5002
+Gap MAE (pred gap vs true): 0.17545 | Gap MAE (S1-T1 vs true): 0.17407 | Gap Consistency (S1-T1 vs pred gap): 0.01512
+Epoch 281|Train Loss: 17.2844| Vali Loss:2.4295
+Gap MAE (pred gap vs true): 0.16742 | Gap MAE (S1-T1 vs true): 0.16661 | Gap Consistency (S1-T1 vs pred gap): 0.01526
+-------------------------------------------------------
+epoch: 280
+best_MAE: 0.15919
+Epoch 282|Train Loss: 17.9219| Vali Loss:2.2305
+Gap MAE (pred gap vs true): 0.17299 | Gap MAE (S1-T1 vs true): 0.17304 | Gap Consistency (S1-T1 vs pred gap): 0.01473
+Epoch 283|Train Loss: 17.2731| Vali Loss:2.4324
+Gap MAE (pred gap vs true): 0.18221 | Gap MAE (S1-T1 vs true): 0.17970 | Gap Consistency (S1-T1 vs pred gap): 0.01885
+Epoch 284|Train Loss: 17.6942| Vali Loss:2.5744
+Gap MAE (pred gap vs true): 0.17048 | Gap MAE (S1-T1 vs true): 0.16961 | Gap Consistency (S1-T1 vs pred gap): 0.01343
+Epoch 285|Train Loss: 18.1394| Vali Loss:2.6467
+Gap MAE (pred gap vs true): 0.17634 | Gap MAE (S1-T1 vs true): 0.17625 | Gap Consistency (S1-T1 vs pred gap): 0.01632
+Epoch 286|Train Loss: 17.6622| Vali Loss:2.3612
+Gap MAE (pred gap vs true): 0.17267 | Gap MAE (S1-T1 vs true): 0.17140 | Gap Consistency (S1-T1 vs pred gap): 0.01271
+Epoch 287|Train Loss: 17.2197| Vali Loss:2.3799
+Gap MAE (pred gap vs true): 0.16636 | Gap MAE (S1-T1 vs true): 0.16644 | Gap Consistency (S1-T1 vs pred gap): 0.01240
+Epoch 288|Train Loss: 17.2968| Vali Loss:2.3086
+[I 260517 23:56:19 main:770] MAE: 0.15857
+Gap MAE (pred gap vs true): 0.15857 | Gap MAE (S1-T1 vs true): 0.15788 | Gap Consistency (S1-T1 vs pred gap): 0.01609
+Epoch [288], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch288_mae0.15857.pth
+Epoch 289|Train Loss: 17.2447| Vali Loss:2.3844
+Gap MAE (pred gap vs true): 0.17801 | Gap MAE (S1-T1 vs true): 0.17636 | Gap Consistency (S1-T1 vs pred gap): 0.01573
+Epoch 290|Train Loss: 17.5179| Vali Loss:2.3768
+Gap MAE (pred gap vs true): 0.19093 | Gap MAE (S1-T1 vs true): 0.18907 | Gap Consistency (S1-T1 vs pred gap): 0.01432
+Epoch 291|Train Loss: 17.8313| Vali Loss:2.6647
+Gap MAE (pred gap vs true): 0.17164 | Gap MAE (S1-T1 vs true): 0.16889 | Gap Consistency (S1-T1 vs pred gap): 0.01848
+-------------------------------------------------------
+epoch: 290
+best_MAE: 0.15857
+Epoch 292|Train Loss: 17.5648| Vali Loss:2.3459
+Gap MAE (pred gap vs true): 0.17135 | Gap MAE (S1-T1 vs true): 0.17127 | Gap Consistency (S1-T1 vs pred gap): 0.01554
+Epoch 293|Train Loss: 17.3430| Vali Loss:2.3446
+Gap MAE (pred gap vs true): 0.17313 | Gap MAE (S1-T1 vs true): 0.17179 | Gap Consistency (S1-T1 vs pred gap): 0.01401
+Epoch 294|Train Loss: 17.2266| Vali Loss:2.4801
+Gap MAE (pred gap vs true): 0.16308 | Gap MAE (S1-T1 vs true): 0.16292 | Gap Consistency (S1-T1 vs pred gap): 0.01394
+Epoch 295|Train Loss: 17.3475| Vali Loss:2.2968
+Gap MAE (pred gap vs true): 0.17673 | Gap MAE (S1-T1 vs true): 0.17553 | Gap Consistency (S1-T1 vs pred gap): 0.01503
+Epoch 296|Train Loss: 16.9104| Vali Loss:2.3366
+Gap MAE (pred gap vs true): 0.16627 | Gap MAE (S1-T1 vs true): 0.16653 | Gap Consistency (S1-T1 vs pred gap): 0.01303
+Epoch 297|Train Loss: 17.7275| Vali Loss:2.2444
+[I 260517 23:57:42 main:770] MAE: 0.15809
+Gap MAE (pred gap vs true): 0.15809 | Gap MAE (S1-T1 vs true): 0.15869 | Gap Consistency (S1-T1 vs pred gap): 0.01401
+Epoch [297], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch297_mae0.15809.pth
+Epoch 298|Train Loss: 17.0865| Vali Loss:2.4469
+Gap MAE (pred gap vs true): 0.15878 | Gap MAE (S1-T1 vs true): 0.15723 | Gap Consistency (S1-T1 vs pred gap): 0.01557
+Epoch 299|Train Loss: 17.5987| Vali Loss:2.1465
+Gap MAE (pred gap vs true): 0.15995 | Gap MAE (S1-T1 vs true): 0.15991 | Gap Consistency (S1-T1 vs pred gap): 0.01321
+Epoch 300|Train Loss: 17.3098| Vali Loss:2.4979
+Gap MAE (pred gap vs true): 0.16440 | Gap MAE (S1-T1 vs true): 0.16235 | Gap Consistency (S1-T1 vs pred gap): 0.01482
+Epoch 301|Train Loss: 17.3618| Vali Loss:2.3295
+Gap MAE (pred gap vs true): 0.16152 | Gap MAE (S1-T1 vs true): 0.16240 | Gap Consistency (S1-T1 vs pred gap): 0.01210
+-------------------------------------------------------
+epoch: 300
+best_MAE: 0.15809
+Epoch 302|Train Loss: 17.0074| Vali Loss:2.9028
+Gap MAE (pred gap vs true): 0.18250 | Gap MAE (S1-T1 vs true): 0.18178 | Gap Consistency (S1-T1 vs pred gap): 0.01520
+Epoch 303|Train Loss: 17.6322| Vali Loss:2.2632
+Gap MAE (pred gap vs true): 0.16990 | Gap MAE (S1-T1 vs true): 0.16971 | Gap Consistency (S1-T1 vs pred gap): 0.01426
+Epoch 304|Train Loss: 17.0349| Vali Loss:2.5046
+Gap MAE (pred gap vs true): 0.17878 | Gap MAE (S1-T1 vs true): 0.17829 | Gap Consistency (S1-T1 vs pred gap): 0.01140
+Epoch 305|Train Loss: 17.0578| Vali Loss:2.4105
+Gap MAE (pred gap vs true): 0.16709 | Gap MAE (S1-T1 vs true): 0.16558 | Gap Consistency (S1-T1 vs pred gap): 0.01167
+Epoch 306|Train Loss: 16.9593| Vali Loss:2.4316
+Gap MAE (pred gap vs true): 0.17551 | Gap MAE (S1-T1 vs true): 0.17446 | Gap Consistency (S1-T1 vs pred gap): 0.01336
+Epoch 307|Train Loss: 17.2141| Vali Loss:2.3799
+Gap MAE (pred gap vs true): 0.16770 | Gap MAE (S1-T1 vs true): 0.16665 | Gap Consistency (S1-T1 vs pred gap): 0.01154
+Epoch 308|Train Loss: 17.4197| Vali Loss:2.4738
+Gap MAE (pred gap vs true): 0.17053 | Gap MAE (S1-T1 vs true): 0.16921 | Gap Consistency (S1-T1 vs pred gap): 0.01362
+Epoch 309|Train Loss: 17.4946| Vali Loss:2.2663
+[I 260517 23:59:30 main:770] MAE: 0.15435
+Gap MAE (pred gap vs true): 0.15435 | Gap MAE (S1-T1 vs true): 0.15162 | Gap Consistency (S1-T1 vs pred gap): 0.01554
+Epoch [309], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch309_mae0.15435.pth
+Epoch 310|Train Loss: 17.5190| Vali Loss:2.4433
+Gap MAE (pred gap vs true): 0.17180 | Gap MAE (S1-T1 vs true): 0.17157 | Gap Consistency (S1-T1 vs pred gap): 0.01410
+Epoch 311|Train Loss: 17.5205| Vali Loss:2.4459
+Gap MAE (pred gap vs true): 0.16863 | Gap MAE (S1-T1 vs true): 0.16803 | Gap Consistency (S1-T1 vs pred gap): 0.01481
+-------------------------------------------------------
+epoch: 310
+best_MAE: 0.15435
+Epoch 312|Train Loss: 17.4664| Vali Loss:2.4004
+Gap MAE (pred gap vs true): 0.15750 | Gap MAE (S1-T1 vs true): 0.15709 | Gap Consistency (S1-T1 vs pred gap): 0.01214
+Epoch 313|Train Loss: 16.5659| Vali Loss:2.2786
+Gap MAE (pred gap vs true): 0.15887 | Gap MAE (S1-T1 vs true): 0.15766 | Gap Consistency (S1-T1 vs pred gap): 0.01334
+Epoch 314|Train Loss: 16.6292| Vali Loss:2.3365
+Gap MAE (pred gap vs true): 0.15717 | Gap MAE (S1-T1 vs true): 0.15596 | Gap Consistency (S1-T1 vs pred gap): 0.01095
+Epoch 315|Train Loss: 16.7751| Vali Loss:2.3799
+Gap MAE (pred gap vs true): 0.17103 | Gap MAE (S1-T1 vs true): 0.17062 | Gap Consistency (S1-T1 vs pred gap): 0.01320
+Epoch 316|Train Loss: 16.8065| Vali Loss:2.3388
+Gap MAE (pred gap vs true): 0.15935 | Gap MAE (S1-T1 vs true): 0.16016 | Gap Consistency (S1-T1 vs pred gap): 0.01275
+Epoch 317|Train Loss: 17.2018| Vali Loss:2.4768
+Gap MAE (pred gap vs true): 0.16012 | Gap MAE (S1-T1 vs true): 0.16052 | Gap Consistency (S1-T1 vs pred gap): 0.01041
+Epoch 318|Train Loss: 16.8329| Vali Loss:2.3781
+Gap MAE (pred gap vs true): 0.16642 | Gap MAE (S1-T1 vs true): 0.16701 | Gap Consistency (S1-T1 vs pred gap): 0.01213
+Epoch 319|Train Loss: 17.7261| Vali Loss:2.4935
+Gap MAE (pred gap vs true): 0.17673 | Gap MAE (S1-T1 vs true): 0.17643 | Gap Consistency (S1-T1 vs pred gap): 0.01311
+Epoch 320|Train Loss: 17.0879| Vali Loss:2.3598
+Gap MAE (pred gap vs true): 0.16460 | Gap MAE (S1-T1 vs true): 0.16463 | Gap Consistency (S1-T1 vs pred gap): 0.01175
+Epoch 321|Train Loss: 17.4805| Vali Loss:2.2907
+Gap MAE (pred gap vs true): 0.16075 | Gap MAE (S1-T1 vs true): 0.16051 | Gap Consistency (S1-T1 vs pred gap): 0.01173
+-------------------------------------------------------
+epoch: 320
+best_MAE: 0.15435
+Epoch 322|Train Loss: 16.9921| Vali Loss:2.2495
+Gap MAE (pred gap vs true): 0.15726 | Gap MAE (S1-T1 vs true): 0.15646 | Gap Consistency (S1-T1 vs pred gap): 0.01272
+Epoch 323|Train Loss: 16.7916| Vali Loss:2.4155
+Gap MAE (pred gap vs true): 0.16219 | Gap MAE (S1-T1 vs true): 0.16072 | Gap Consistency (S1-T1 vs pred gap): 0.01137
+Epoch 324|Train Loss: 17.0546| Vali Loss:2.4552
+Gap MAE (pred gap vs true): 0.16234 | Gap MAE (S1-T1 vs true): 0.16137 | Gap Consistency (S1-T1 vs pred gap): 0.01318
+Epoch 325|Train Loss: 17.0430| Vali Loss:2.3019
+Gap MAE (pred gap vs true): 0.16890 | Gap MAE (S1-T1 vs true): 0.16852 | Gap Consistency (S1-T1 vs pred gap): 0.01100
+Epoch 326|Train Loss: 17.1030| Vali Loss:2.2667
+Gap MAE (pred gap vs true): 0.15607 | Gap MAE (S1-T1 vs true): 0.15613 | Gap Consistency (S1-T1 vs pred gap): 0.01370
+Epoch 327|Train Loss: 16.5542| Vali Loss:2.3917
+Gap MAE (pred gap vs true): 0.16660 | Gap MAE (S1-T1 vs true): 0.16495 | Gap Consistency (S1-T1 vs pred gap): 0.01069
+Epoch 328|Train Loss: 16.8957| Vali Loss:2.2674
+Gap MAE (pred gap vs true): 0.16150 | Gap MAE (S1-T1 vs true): 0.16063 | Gap Consistency (S1-T1 vs pred gap): 0.01143
+Epoch 329|Train Loss: 16.5774| Vali Loss:2.3371
+Gap MAE (pred gap vs true): 0.16257 | Gap MAE (S1-T1 vs true): 0.16217 | Gap Consistency (S1-T1 vs pred gap): 0.01288
+Epoch 330|Train Loss: 17.2023| Vali Loss:2.4598
+Gap MAE (pred gap vs true): 0.16365 | Gap MAE (S1-T1 vs true): 0.16240 | Gap Consistency (S1-T1 vs pred gap): 0.01265
+Epoch 331|Train Loss: 17.1518| Vali Loss:2.3201
+Gap MAE (pred gap vs true): 0.17145 | Gap MAE (S1-T1 vs true): 0.16999 | Gap Consistency (S1-T1 vs pred gap): 0.01403
+-------------------------------------------------------
+epoch: 330
+best_MAE: 0.15435
+Epoch 332|Train Loss: 16.9594| Vali Loss:2.2253
+Gap MAE (pred gap vs true): 0.16370 | Gap MAE (S1-T1 vs true): 0.16302 | Gap Consistency (S1-T1 vs pred gap): 0.01253
+Epoch 333|Train Loss: 16.9559| Vali Loss:2.4813
+Gap MAE (pred gap vs true): 0.16409 | Gap MAE (S1-T1 vs true): 0.16343 | Gap Consistency (S1-T1 vs pred gap): 0.01022
+Epoch 334|Train Loss: 17.0354| Vali Loss:2.2265
+[I 260518 00:03:18 main:770] MAE: 0.15220
+Gap MAE (pred gap vs true): 0.15220 | Gap MAE (S1-T1 vs true): 0.15159 | Gap Consistency (S1-T1 vs pred gap): 0.01110
+Epoch [334], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch334_mae0.15220.pth
+Epoch 335|Train Loss: 16.8617| Vali Loss:2.1655
+Gap MAE (pred gap vs true): 0.16900 | Gap MAE (S1-T1 vs true): 0.16922 | Gap Consistency (S1-T1 vs pred gap): 0.01290
+Epoch 336|Train Loss: 16.7490| Vali Loss:2.2156
+Gap MAE (pred gap vs true): 0.16260 | Gap MAE (S1-T1 vs true): 0.16225 | Gap Consistency (S1-T1 vs pred gap): 0.01083
+Epoch 337|Train Loss: 16.6848| Vali Loss:2.4456
+Gap MAE (pred gap vs true): 0.16166 | Gap MAE (S1-T1 vs true): 0.16169 | Gap Consistency (S1-T1 vs pred gap): 0.01084
+Epoch 338|Train Loss: 16.5720| Vali Loss:2.2739
+Gap MAE (pred gap vs true): 0.16515 | Gap MAE (S1-T1 vs true): 0.16473 | Gap Consistency (S1-T1 vs pred gap): 0.01245
+Epoch 339|Train Loss: 16.8500| Vali Loss:2.2859
+Gap MAE (pred gap vs true): 0.16547 | Gap MAE (S1-T1 vs true): 0.16466 | Gap Consistency (S1-T1 vs pred gap): 0.01304
+Epoch 340|Train Loss: 16.7546| Vali Loss:2.2136
+Gap MAE (pred gap vs true): 0.16188 | Gap MAE (S1-T1 vs true): 0.16118 | Gap Consistency (S1-T1 vs pred gap): 0.01150
+Epoch 341|Train Loss: 16.7985| Vali Loss:2.2999
+Gap MAE (pred gap vs true): 0.15534 | Gap MAE (S1-T1 vs true): 0.15479 | Gap Consistency (S1-T1 vs pred gap): 0.01360
+-------------------------------------------------------
+epoch: 340
+best_MAE: 0.1522
+Epoch 342|Train Loss: 16.6418| Vali Loss:2.6218
+Gap MAE (pred gap vs true): 0.16270 | Gap MAE (S1-T1 vs true): 0.15999 | Gap Consistency (S1-T1 vs pred gap): 0.01231
+Epoch 343|Train Loss: 16.9760| Vali Loss:2.4379
+Gap MAE (pred gap vs true): 0.16160 | Gap MAE (S1-T1 vs true): 0.16027 | Gap Consistency (S1-T1 vs pred gap): 0.01170
+Epoch 344|Train Loss: 16.8136| Vali Loss:2.2059
+Gap MAE (pred gap vs true): 0.16147 | Gap MAE (S1-T1 vs true): 0.15954 | Gap Consistency (S1-T1 vs pred gap): 0.01203
+Epoch 345|Train Loss: 16.4897| Vali Loss:2.2270
+Gap MAE (pred gap vs true): 0.16617 | Gap MAE (S1-T1 vs true): 0.16527 | Gap Consistency (S1-T1 vs pred gap): 0.01185
+Epoch 346|Train Loss: 16.4880| Vali Loss:2.3008
+Gap MAE (pred gap vs true): 0.16538 | Gap MAE (S1-T1 vs true): 0.16418 | Gap Consistency (S1-T1 vs pred gap): 0.01084
+Epoch 347|Train Loss: 16.4651| Vali Loss:2.2144
+Gap MAE (pred gap vs true): 0.15497 | Gap MAE (S1-T1 vs true): 0.15373 | Gap Consistency (S1-T1 vs pred gap): 0.01258
+Epoch 348|Train Loss: 16.5866| Vali Loss:2.5565
+Gap MAE (pred gap vs true): 0.15637 | Gap MAE (S1-T1 vs true): 0.15622 | Gap Consistency (S1-T1 vs pred gap): 0.01170
+Epoch 349|Train Loss: 16.6735| Vali Loss:2.3833
+Gap MAE (pred gap vs true): 0.16325 | Gap MAE (S1-T1 vs true): 0.16223 | Gap Consistency (S1-T1 vs pred gap): 0.01149
+Epoch 350|Train Loss: 16.4558| Vali Loss:2.5566
+Gap MAE (pred gap vs true): 0.17959 | Gap MAE (S1-T1 vs true): 0.17688 | Gap Consistency (S1-T1 vs pred gap): 0.01192
+Epoch 351|Train Loss: 16.5792| Vali Loss:2.3601
+Gap MAE (pred gap vs true): 0.16119 | Gap MAE (S1-T1 vs true): 0.16017 | Gap Consistency (S1-T1 vs pred gap): 0.01400
+-------------------------------------------------------
+epoch: 350
+best_MAE: 0.1522
+Epoch 352|Train Loss: 16.8838| Vali Loss:2.2203
+Gap MAE (pred gap vs true): 0.15536 | Gap MAE (S1-T1 vs true): 0.15518 | Gap Consistency (S1-T1 vs pred gap): 0.01085
+Epoch 353|Train Loss: 16.5701| Vali Loss:2.3232
+Gap MAE (pred gap vs true): 0.16094 | Gap MAE (S1-T1 vs true): 0.15994 | Gap Consistency (S1-T1 vs pred gap): 0.01177
+Epoch 354|Train Loss: 16.4737| Vali Loss:2.2868
+Gap MAE (pred gap vs true): 0.16488 | Gap MAE (S1-T1 vs true): 0.16339 | Gap Consistency (S1-T1 vs pred gap): 0.01158
+Epoch 355|Train Loss: 16.4359| Vali Loss:2.3336
+Gap MAE (pred gap vs true): 0.16675 | Gap MAE (S1-T1 vs true): 0.16549 | Gap Consistency (S1-T1 vs pred gap): 0.01077
+Epoch 356|Train Loss: 16.5120| Vali Loss:2.2790
+Gap MAE (pred gap vs true): 0.16326 | Gap MAE (S1-T1 vs true): 0.16265 | Gap Consistency (S1-T1 vs pred gap): 0.01130
+Epoch 357|Train Loss: 16.6691| Vali Loss:2.3584
+Gap MAE (pred gap vs true): 0.16530 | Gap MAE (S1-T1 vs true): 0.16423 | Gap Consistency (S1-T1 vs pred gap): 0.01166
+Epoch 358|Train Loss: 16.5813| Vali Loss:2.3760
+Gap MAE (pred gap vs true): 0.15667 | Gap MAE (S1-T1 vs true): 0.15601 | Gap Consistency (S1-T1 vs pred gap): 0.01213
+Epoch 359|Train Loss: 16.2952| Vali Loss:2.5394
+Gap MAE (pred gap vs true): 0.18110 | Gap MAE (S1-T1 vs true): 0.18010 | Gap Consistency (S1-T1 vs pred gap): 0.01137
+Epoch 360|Train Loss: 16.3080| Vali Loss:2.2036
+Gap MAE (pred gap vs true): 0.16628 | Gap MAE (S1-T1 vs true): 0.16567 | Gap Consistency (S1-T1 vs pred gap): 0.01252
+Epoch 361|Train Loss: 16.4768| Vali Loss:2.2509
+Gap MAE (pred gap vs true): 0.15902 | Gap MAE (S1-T1 vs true): 0.15861 | Gap Consistency (S1-T1 vs pred gap): 0.01044
+-------------------------------------------------------
+epoch: 360
+best_MAE: 0.1522
+Epoch 362|Train Loss: 16.5140| Vali Loss:2.2339
+Gap MAE (pred gap vs true): 0.15790 | Gap MAE (S1-T1 vs true): 0.15670 | Gap Consistency (S1-T1 vs pred gap): 0.01150
+Epoch 363|Train Loss: 16.3881| Vali Loss:2.1526
+Gap MAE (pred gap vs true): 0.16582 | Gap MAE (S1-T1 vs true): 0.16503 | Gap Consistency (S1-T1 vs pred gap): 0.01093
+Epoch 364|Train Loss: 16.2459| Vali Loss:2.5581
+Gap MAE (pred gap vs true): 0.17969 | Gap MAE (S1-T1 vs true): 0.17827 | Gap Consistency (S1-T1 vs pred gap): 0.01121
+Epoch 365|Train Loss: 16.7445| Vali Loss:2.3621
+Gap MAE (pred gap vs true): 0.16287 | Gap MAE (S1-T1 vs true): 0.16190 | Gap Consistency (S1-T1 vs pred gap): 0.01251
+Epoch 366|Train Loss: 16.6451| Vali Loss:2.2759
+Gap MAE (pred gap vs true): 0.15657 | Gap MAE (S1-T1 vs true): 0.15591 | Gap Consistency (S1-T1 vs pred gap): 0.01078
+Epoch 367|Train Loss: 16.6467| Vali Loss:2.3620
+Gap MAE (pred gap vs true): 0.16413 | Gap MAE (S1-T1 vs true): 0.16266 | Gap Consistency (S1-T1 vs pred gap): 0.01154
+Epoch 368|Train Loss: 16.5391| Vali Loss:2.3056
+Gap MAE (pred gap vs true): 0.15613 | Gap MAE (S1-T1 vs true): 0.15490 | Gap Consistency (S1-T1 vs pred gap): 0.01126
+Epoch 369|Train Loss: 16.3859| Vali Loss:2.3630
+Gap MAE (pred gap vs true): 0.15883 | Gap MAE (S1-T1 vs true): 0.15837 | Gap Consistency (S1-T1 vs pred gap): 0.01132
+Epoch 370|Train Loss: 16.5162| Vali Loss:2.1723
+Gap MAE (pred gap vs true): 0.15524 | Gap MAE (S1-T1 vs true): 0.15447 | Gap Consistency (S1-T1 vs pred gap): 0.01109
+Epoch 371|Train Loss: 16.4544| Vali Loss:2.2104
+Gap MAE (pred gap vs true): 0.16164 | Gap MAE (S1-T1 vs true): 0.15965 | Gap Consistency (S1-T1 vs pred gap): 0.01147
+-------------------------------------------------------
+epoch: 370
+best_MAE: 0.1522
+Epoch 372|Train Loss: 16.4953| Vali Loss:2.2014
+Gap MAE (pred gap vs true): 0.17634 | Gap MAE (S1-T1 vs true): 0.17520 | Gap Consistency (S1-T1 vs pred gap): 0.01493
+Epoch 373|Train Loss: 16.3988| Vali Loss:2.2914
+Gap MAE (pred gap vs true): 0.16921 | Gap MAE (S1-T1 vs true): 0.16828 | Gap Consistency (S1-T1 vs pred gap): 0.00956
+Epoch 374|Train Loss: 16.3239| Vali Loss:2.3016
+Gap MAE (pred gap vs true): 0.15903 | Gap MAE (S1-T1 vs true): 0.15725 | Gap Consistency (S1-T1 vs pred gap): 0.01163
+Epoch 375|Train Loss: 16.3809| Vali Loss:2.1830
+Gap MAE (pred gap vs true): 0.15782 | Gap MAE (S1-T1 vs true): 0.15765 | Gap Consistency (S1-T1 vs pred gap): 0.01200
+Epoch 376|Train Loss: 16.2203| Vali Loss:2.4488
+Gap MAE (pred gap vs true): 0.15739 | Gap MAE (S1-T1 vs true): 0.15686 | Gap Consistency (S1-T1 vs pred gap): 0.01176
+Epoch 377|Train Loss: 17.0965| Vali Loss:2.3064
+Gap MAE (pred gap vs true): 0.15738 | Gap MAE (S1-T1 vs true): 0.15747 | Gap Consistency (S1-T1 vs pred gap): 0.01423
+Epoch 378|Train Loss: 16.7210| Vali Loss:2.2263
+Gap MAE (pred gap vs true): 0.16884 | Gap MAE (S1-T1 vs true): 0.16789 | Gap Consistency (S1-T1 vs pred gap): 0.01168
+Epoch 379|Train Loss: 16.0439| Vali Loss:2.4542
+Gap MAE (pred gap vs true): 0.15429 | Gap MAE (S1-T1 vs true): 0.15342 | Gap Consistency (S1-T1 vs pred gap): 0.01078
+Epoch 380|Train Loss: 16.2137| Vali Loss:2.1762
+Gap MAE (pred gap vs true): 0.16073 | Gap MAE (S1-T1 vs true): 0.16008 | Gap Consistency (S1-T1 vs pred gap): 0.01094
+Epoch 381|Train Loss: 16.1894| Vali Loss:2.0977
+Gap MAE (pred gap vs true): 0.16261 | Gap MAE (S1-T1 vs true): 0.16182 | Gap Consistency (S1-T1 vs pred gap): 0.01089
+-------------------------------------------------------
+epoch: 380
+best_MAE: 0.1522
+Epoch 382|Train Loss: 16.3447| Vali Loss:2.2201
+Gap MAE (pred gap vs true): 0.16440 | Gap MAE (S1-T1 vs true): 0.16331 | Gap Consistency (S1-T1 vs pred gap): 0.01072
+Epoch 383|Train Loss: 16.2955| Vali Loss:2.1192
+Gap MAE (pred gap vs true): 0.15758 | Gap MAE (S1-T1 vs true): 0.15697 | Gap Consistency (S1-T1 vs pred gap): 0.00925
+Epoch 384|Train Loss: 16.3070| Vali Loss:2.3628
+Gap MAE (pred gap vs true): 0.17144 | Gap MAE (S1-T1 vs true): 0.17021 | Gap Consistency (S1-T1 vs pred gap): 0.01058
+Epoch 385|Train Loss: 16.3446| Vali Loss:2.1799
+Gap MAE (pred gap vs true): 0.15870 | Gap MAE (S1-T1 vs true): 0.15780 | Gap Consistency (S1-T1 vs pred gap): 0.01003
+Epoch 386|Train Loss: 16.5166| Vali Loss:2.1335
+Gap MAE (pred gap vs true): 0.15909 | Gap MAE (S1-T1 vs true): 0.15858 | Gap Consistency (S1-T1 vs pred gap): 0.01053
+Epoch 387|Train Loss: 16.6764| Vali Loss:2.1286
+[I 260518 00:11:20 main:770] MAE: 0.15136
+Gap MAE (pred gap vs true): 0.15136 | Gap MAE (S1-T1 vs true): 0.15137 | Gap Consistency (S1-T1 vs pred gap): 0.01041
+Epoch [387], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch387_mae0.15136.pth
+Epoch 388|Train Loss: 15.9712| Vali Loss:2.3369
+Gap MAE (pred gap vs true): 0.15391 | Gap MAE (S1-T1 vs true): 0.15267 | Gap Consistency (S1-T1 vs pred gap): 0.00972
+Epoch 389|Train Loss: 16.3686| Vali Loss:2.2714
+Gap MAE (pred gap vs true): 0.16361 | Gap MAE (S1-T1 vs true): 0.16137 | Gap Consistency (S1-T1 vs pred gap): 0.01126
+Epoch 390|Train Loss: 16.2585| Vali Loss:2.2041
+Gap MAE (pred gap vs true): 0.16129 | Gap MAE (S1-T1 vs true): 0.16001 | Gap Consistency (S1-T1 vs pred gap): 0.01041
+Epoch 391|Train Loss: 16.1831| Vali Loss:2.3368
+Gap MAE (pred gap vs true): 0.15178 | Gap MAE (S1-T1 vs true): 0.15140 | Gap Consistency (S1-T1 vs pred gap): 0.00993
+-------------------------------------------------------
+epoch: 390
+best_MAE: 0.15136
+Epoch 392|Train Loss: 16.4268| Vali Loss:2.2281
+Gap MAE (pred gap vs true): 0.16547 | Gap MAE (S1-T1 vs true): 0.16468 | Gap Consistency (S1-T1 vs pred gap): 0.00881
+Epoch 393|Train Loss: 16.2682| Vali Loss:2.2217
+Gap MAE (pred gap vs true): 0.15720 | Gap MAE (S1-T1 vs true): 0.15513 | Gap Consistency (S1-T1 vs pred gap): 0.01174
+Epoch 394|Train Loss: 16.3150| Vali Loss:2.1904
+Gap MAE (pred gap vs true): 0.16877 | Gap MAE (S1-T1 vs true): 0.16741 | Gap Consistency (S1-T1 vs pred gap): 0.01256
+Epoch 395|Train Loss: 16.0548| Vali Loss:2.1278
+Gap MAE (pred gap vs true): 0.15709 | Gap MAE (S1-T1 vs true): 0.15652 | Gap Consistency (S1-T1 vs pred gap): 0.00919
+Epoch 396|Train Loss: 16.0226| Vali Loss:2.3249
+Gap MAE (pred gap vs true): 0.16170 | Gap MAE (S1-T1 vs true): 0.16098 | Gap Consistency (S1-T1 vs pred gap): 0.00892
+Epoch 397|Train Loss: 16.0782| Vali Loss:2.3086
+Gap MAE (pred gap vs true): 0.15424 | Gap MAE (S1-T1 vs true): 0.15357 | Gap Consistency (S1-T1 vs pred gap): 0.01101
+Epoch 398|Train Loss: 16.5572| Vali Loss:2.2981
+Gap MAE (pred gap vs true): 0.17031 | Gap MAE (S1-T1 vs true): 0.16937 | Gap Consistency (S1-T1 vs pred gap): 0.01139
+Epoch 399|Train Loss: 16.1913| Vali Loss:2.1316
+Gap MAE (pred gap vs true): 0.15967 | Gap MAE (S1-T1 vs true): 0.15975 | Gap Consistency (S1-T1 vs pred gap): 0.00926
+Epoch 400|Train Loss: 16.1471| Vali Loss:2.3295
+Gap MAE (pred gap vs true): 0.17037 | Gap MAE (S1-T1 vs true): 0.16905 | Gap Consistency (S1-T1 vs pred gap): 0.00946
+Epoch 401|Train Loss: 15.9187| Vali Loss:2.3338
+Gap MAE (pred gap vs true): 0.15248 | Gap MAE (S1-T1 vs true): 0.15074 | Gap Consistency (S1-T1 vs pred gap): 0.01097
+-------------------------------------------------------
+epoch: 400
+best_MAE: 0.15136
+Epoch 402|Train Loss: 16.1870| Vali Loss:2.1388
+Gap MAE (pred gap vs true): 0.15536 | Gap MAE (S1-T1 vs true): 0.15444 | Gap Consistency (S1-T1 vs pred gap): 0.01088
+Epoch 403|Train Loss: 16.2395| Vali Loss:2.2765
+Gap MAE (pred gap vs true): 0.16220 | Gap MAE (S1-T1 vs true): 0.16057 | Gap Consistency (S1-T1 vs pred gap): 0.01013
+Epoch 404|Train Loss: 16.2498| Vali Loss:2.5337
+Gap MAE (pred gap vs true): 0.16360 | Gap MAE (S1-T1 vs true): 0.16206 | Gap Consistency (S1-T1 vs pred gap): 0.01035
+Epoch 405|Train Loss: 16.1399| Vali Loss:2.4847
+Gap MAE (pred gap vs true): 0.15741 | Gap MAE (S1-T1 vs true): 0.15628 | Gap Consistency (S1-T1 vs pred gap): 0.01052
+Epoch 406|Train Loss: 16.0596| Vali Loss:2.1105
+Gap MAE (pred gap vs true): 0.15598 | Gap MAE (S1-T1 vs true): 0.15483 | Gap Consistency (S1-T1 vs pred gap): 0.01028
+Epoch 407|Train Loss: 15.7216| Vali Loss:2.1423
+Gap MAE (pred gap vs true): 0.15938 | Gap MAE (S1-T1 vs true): 0.15872 | Gap Consistency (S1-T1 vs pred gap): 0.00954
+Epoch 408|Train Loss: 15.8410| Vali Loss:2.3165
+Gap MAE (pred gap vs true): 0.16208 | Gap MAE (S1-T1 vs true): 0.16048 | Gap Consistency (S1-T1 vs pred gap): 0.00980
+Epoch 409|Train Loss: 16.1452| Vali Loss:2.1904
+Gap MAE (pred gap vs true): 0.17561 | Gap MAE (S1-T1 vs true): 0.17450 | Gap Consistency (S1-T1 vs pred gap): 0.01016
+Epoch 410|Train Loss: 16.0586| Vali Loss:2.1496
+Gap MAE (pred gap vs true): 0.15251 | Gap MAE (S1-T1 vs true): 0.15096 | Gap Consistency (S1-T1 vs pred gap): 0.00975
+Epoch 411|Train Loss: 15.7860| Vali Loss:2.2523
+Gap MAE (pred gap vs true): 0.15628 | Gap MAE (S1-T1 vs true): 0.15620 | Gap Consistency (S1-T1 vs pred gap): 0.01012
+-------------------------------------------------------
+epoch: 410
+best_MAE: 0.15136
+Epoch 412|Train Loss: 16.2132| Vali Loss:2.1174
+[I 260518 00:15:12 main:770] MAE: 0.15126
+Gap MAE (pred gap vs true): 0.15126 | Gap MAE (S1-T1 vs true): 0.15050 | Gap Consistency (S1-T1 vs pred gap): 0.00926
+Epoch [412], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch412_mae0.15126.pth
+Epoch 413|Train Loss: 15.8651| Vali Loss:2.1781
+Gap MAE (pred gap vs true): 0.15363 | Gap MAE (S1-T1 vs true): 0.15262 | Gap Consistency (S1-T1 vs pred gap): 0.01008
+Epoch 414|Train Loss: 15.9846| Vali Loss:2.2984
+Gap MAE (pred gap vs true): 0.15432 | Gap MAE (S1-T1 vs true): 0.15366 | Gap Consistency (S1-T1 vs pred gap): 0.01052
+Epoch 415|Train Loss: 16.0657| Vali Loss:2.2175
+Gap MAE (pred gap vs true): 0.15792 | Gap MAE (S1-T1 vs true): 0.15753 | Gap Consistency (S1-T1 vs pred gap): 0.00874
+Epoch 416|Train Loss: 16.0565| Vali Loss:2.2100
+Gap MAE (pred gap vs true): 0.15982 | Gap MAE (S1-T1 vs true): 0.15999 | Gap Consistency (S1-T1 vs pred gap): 0.00920
+Epoch 417|Train Loss: 15.8133| Vali Loss:2.2037
+Gap MAE (pred gap vs true): 0.15632 | Gap MAE (S1-T1 vs true): 0.15501 | Gap Consistency (S1-T1 vs pred gap): 0.01178
+Epoch 418|Train Loss: 15.8675| Vali Loss:2.2211
+Gap MAE (pred gap vs true): 0.15628 | Gap MAE (S1-T1 vs true): 0.15537 | Gap Consistency (S1-T1 vs pred gap): 0.00912
+Epoch 419|Train Loss: 15.8639| Vali Loss:2.2270
+Gap MAE (pred gap vs true): 0.15320 | Gap MAE (S1-T1 vs true): 0.15212 | Gap Consistency (S1-T1 vs pred gap): 0.01050
+Epoch 420|Train Loss: 15.9919| Vali Loss:2.1507
+[I 260518 00:16:37 main:770] MAE: 0.14977
+Gap MAE (pred gap vs true): 0.14977 | Gap MAE (S1-T1 vs true): 0.14874 | Gap Consistency (S1-T1 vs pred gap): 0.00882
+Epoch [420], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch420_mae0.14977.pth
+Epoch 421|Train Loss: 16.0528| Vali Loss:2.0903
+Gap MAE (pred gap vs true): 0.15544 | Gap MAE (S1-T1 vs true): 0.15406 | Gap Consistency (S1-T1 vs pred gap): 0.01074
+-------------------------------------------------------
+epoch: 420
+best_MAE: 0.14977
+Epoch 422|Train Loss: 15.9312| Vali Loss:2.2093
+Gap MAE (pred gap vs true): 0.15189 | Gap MAE (S1-T1 vs true): 0.15107 | Gap Consistency (S1-T1 vs pred gap): 0.00875
+Epoch 423|Train Loss: 15.9332| Vali Loss:2.3245
+Gap MAE (pred gap vs true): 0.15927 | Gap MAE (S1-T1 vs true): 0.15821 | Gap Consistency (S1-T1 vs pred gap): 0.00964
+Epoch 424|Train Loss: 16.2660| Vali Loss:2.1784
+Gap MAE (pred gap vs true): 0.15636 | Gap MAE (S1-T1 vs true): 0.15489 | Gap Consistency (S1-T1 vs pred gap): 0.00985
+Epoch 425|Train Loss: 15.5580| Vali Loss:2.2274
+Gap MAE (pred gap vs true): 0.15502 | Gap MAE (S1-T1 vs true): 0.15347 | Gap Consistency (S1-T1 vs pred gap): 0.00983
+Epoch 426|Train Loss: 15.7559| Vali Loss:2.2140
+Gap MAE (pred gap vs true): 0.16112 | Gap MAE (S1-T1 vs true): 0.15987 | Gap Consistency (S1-T1 vs pred gap): 0.00885
+Epoch 427|Train Loss: 15.8190| Vali Loss:2.2840
+Gap MAE (pred gap vs true): 0.17600 | Gap MAE (S1-T1 vs true): 0.17585 | Gap Consistency (S1-T1 vs pred gap): 0.00860
+Epoch 428|Train Loss: 15.4062| Vali Loss:2.3352
+Gap MAE (pred gap vs true): 0.15069 | Gap MAE (S1-T1 vs true): 0.15045 | Gap Consistency (S1-T1 vs pred gap): 0.00936
+Epoch 429|Train Loss: 15.8697| Vali Loss:2.0755
+Gap MAE (pred gap vs true): 0.15873 | Gap MAE (S1-T1 vs true): 0.15823 | Gap Consistency (S1-T1 vs pred gap): 0.00896
+Epoch 430|Train Loss: 15.5091| Vali Loss:2.2971
+Gap MAE (pred gap vs true): 0.16511 | Gap MAE (S1-T1 vs true): 0.16322 | Gap Consistency (S1-T1 vs pred gap): 0.01075
+Epoch 431|Train Loss: 15.9721| Vali Loss:2.2590
+Gap MAE (pred gap vs true): 0.15326 | Gap MAE (S1-T1 vs true): 0.15313 | Gap Consistency (S1-T1 vs pred gap): 0.01086
+-------------------------------------------------------
+epoch: 430
+best_MAE: 0.14977
+Epoch 432|Train Loss: 15.8978| Vali Loss:2.1953
+Gap MAE (pred gap vs true): 0.15801 | Gap MAE (S1-T1 vs true): 0.15690 | Gap Consistency (S1-T1 vs pred gap): 0.00918
+Epoch 433|Train Loss: 16.2383| Vali Loss:2.3501
+Gap MAE (pred gap vs true): 0.16218 | Gap MAE (S1-T1 vs true): 0.16099 | Gap Consistency (S1-T1 vs pred gap): 0.00988
+Epoch 434|Train Loss: 15.8341| Vali Loss:2.1640
+Gap MAE (pred gap vs true): 0.16121 | Gap MAE (S1-T1 vs true): 0.16025 | Gap Consistency (S1-T1 vs pred gap): 0.00927
+Epoch 435|Train Loss: 15.6838| Vali Loss:2.3822
+[I 260518 00:19:04 main:770] MAE: 0.14866
+Gap MAE (pred gap vs true): 0.14866 | Gap MAE (S1-T1 vs true): 0.14818 | Gap Consistency (S1-T1 vs pred gap): 0.00898
+Epoch [435], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch435_mae0.14866.pth
+Epoch 436|Train Loss: 15.8477| Vali Loss:2.2332
+Gap MAE (pred gap vs true): 0.15957 | Gap MAE (S1-T1 vs true): 0.15803 | Gap Consistency (S1-T1 vs pred gap): 0.01035
+Epoch 437|Train Loss: 15.8316| Vali Loss:2.1842
+Gap MAE (pred gap vs true): 0.16242 | Gap MAE (S1-T1 vs true): 0.16098 | Gap Consistency (S1-T1 vs pred gap): 0.00909
+Epoch 438|Train Loss: 16.0261| Vali Loss:2.3211
+Gap MAE (pred gap vs true): 0.16334 | Gap MAE (S1-T1 vs true): 0.16222 | Gap Consistency (S1-T1 vs pred gap): 0.00976
+Epoch 439|Train Loss: 15.5119| Vali Loss:2.3521
+Gap MAE (pred gap vs true): 0.15644 | Gap MAE (S1-T1 vs true): 0.15588 | Gap Consistency (S1-T1 vs pred gap): 0.00798
+Epoch 440|Train Loss: 15.7403| Vali Loss:2.2725
+Gap MAE (pred gap vs true): 0.15507 | Gap MAE (S1-T1 vs true): 0.15403 | Gap Consistency (S1-T1 vs pred gap): 0.00860
+Epoch 441|Train Loss: 15.9109| Vali Loss:2.0624
+Gap MAE (pred gap vs true): 0.15635 | Gap MAE (S1-T1 vs true): 0.15632 | Gap Consistency (S1-T1 vs pred gap): 0.00853
+-------------------------------------------------------
+epoch: 440
+best_MAE: 0.14866
+Epoch 442|Train Loss: 16.0026| Vali Loss:2.0968
+Gap MAE (pred gap vs true): 0.15224 | Gap MAE (S1-T1 vs true): 0.15167 | Gap Consistency (S1-T1 vs pred gap): 0.00824
+Epoch 443|Train Loss: 15.6259| Vali Loss:2.1351
+Gap MAE (pred gap vs true): 0.15640 | Gap MAE (S1-T1 vs true): 0.15581 | Gap Consistency (S1-T1 vs pred gap): 0.00953
+Epoch 444|Train Loss: 15.9149| Vali Loss:2.2108
+Gap MAE (pred gap vs true): 0.15468 | Gap MAE (S1-T1 vs true): 0.15467 | Gap Consistency (S1-T1 vs pred gap): 0.00919
+Epoch 445|Train Loss: 15.6587| Vali Loss:2.0686
+Gap MAE (pred gap vs true): 0.15517 | Gap MAE (S1-T1 vs true): 0.15476 | Gap Consistency (S1-T1 vs pred gap): 0.00816
+Epoch 446|Train Loss: 15.7051| Vali Loss:2.1104
+Gap MAE (pred gap vs true): 0.15449 | Gap MAE (S1-T1 vs true): 0.15403 | Gap Consistency (S1-T1 vs pred gap): 0.00803
+Epoch 447|Train Loss: 15.4864| Vali Loss:2.2285
+Gap MAE (pred gap vs true): 0.16139 | Gap MAE (S1-T1 vs true): 0.15970 | Gap Consistency (S1-T1 vs pred gap): 0.00919
+Epoch 448|Train Loss: 15.8182| Vali Loss:2.2159
+Gap MAE (pred gap vs true): 0.16059 | Gap MAE (S1-T1 vs true): 0.15929 | Gap Consistency (S1-T1 vs pred gap): 0.00977
+Epoch 449|Train Loss: 15.6700| Vali Loss:2.1490
+Gap MAE (pred gap vs true): 0.16478 | Gap MAE (S1-T1 vs true): 0.16355 | Gap Consistency (S1-T1 vs pred gap): 0.00841
+Epoch 450|Train Loss: 15.4223| Vali Loss:1.9738
+Gap MAE (pred gap vs true): 0.16436 | Gap MAE (S1-T1 vs true): 0.16352 | Gap Consistency (S1-T1 vs pred gap): 0.00879
+Epoch 451|Train Loss: 15.2562| Vali Loss:2.0987
+Gap MAE (pred gap vs true): 0.15605 | Gap MAE (S1-T1 vs true): 0.15551 | Gap Consistency (S1-T1 vs pred gap): 0.00882
+-------------------------------------------------------
+epoch: 450
+best_MAE: 0.14866
+Epoch 452|Train Loss: 15.7677| Vali Loss:2.0492
+Gap MAE (pred gap vs true): 0.15152 | Gap MAE (S1-T1 vs true): 0.15153 | Gap Consistency (S1-T1 vs pred gap): 0.00856
+Epoch 453|Train Loss: 15.5358| Vali Loss:2.1781
+Gap MAE (pred gap vs true): 0.16819 | Gap MAE (S1-T1 vs true): 0.16760 | Gap Consistency (S1-T1 vs pred gap): 0.00947
+Epoch 454|Train Loss: 15.4930| Vali Loss:2.5642
+Gap MAE (pred gap vs true): 0.15313 | Gap MAE (S1-T1 vs true): 0.15193 | Gap Consistency (S1-T1 vs pred gap): 0.00894
+Epoch 455|Train Loss: 15.8877| Vali Loss:2.4657
+Gap MAE (pred gap vs true): 0.16227 | Gap MAE (S1-T1 vs true): 0.16137 | Gap Consistency (S1-T1 vs pred gap): 0.00884
+Epoch 456|Train Loss: 15.8342| Vali Loss:2.2103
+Gap MAE (pred gap vs true): 0.16062 | Gap MAE (S1-T1 vs true): 0.16006 | Gap Consistency (S1-T1 vs pred gap): 0.00885
+Epoch 457|Train Loss: 15.9385| Vali Loss:2.0851
+Gap MAE (pred gap vs true): 0.15632 | Gap MAE (S1-T1 vs true): 0.15533 | Gap Consistency (S1-T1 vs pred gap): 0.00849
+Epoch 458|Train Loss: 15.5640| Vali Loss:2.1659
+Gap MAE (pred gap vs true): 0.14924 | Gap MAE (S1-T1 vs true): 0.14858 | Gap Consistency (S1-T1 vs pred gap): 0.00842
+Epoch 459|Train Loss: 15.8085| Vali Loss:2.1150
+Gap MAE (pred gap vs true): 0.16046 | Gap MAE (S1-T1 vs true): 0.15936 | Gap Consistency (S1-T1 vs pred gap): 0.00932
+Epoch 460|Train Loss: 15.5694| Vali Loss:2.0791
+[I 260518 00:22:51 main:770] MAE: 0.14845
+Gap MAE (pred gap vs true): 0.14845 | Gap MAE (S1-T1 vs true): 0.14899 | Gap Consistency (S1-T1 vs pred gap): 0.00952
+Epoch [460], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch460_mae0.14845.pth
+Epoch 461|Train Loss: 15.5782| Vali Loss:2.3676
+Gap MAE (pred gap vs true): 0.17325 | Gap MAE (S1-T1 vs true): 0.17215 | Gap Consistency (S1-T1 vs pred gap): 0.00962
+-------------------------------------------------------
+epoch: 460
+best_MAE: 0.14845
+Epoch 462|Train Loss: 15.5079| Vali Loss:2.0686
+Gap MAE (pred gap vs true): 0.15414 | Gap MAE (S1-T1 vs true): 0.15389 | Gap Consistency (S1-T1 vs pred gap): 0.00800
+Epoch 463|Train Loss: 15.9080| Vali Loss:2.1268
+Gap MAE (pred gap vs true): 0.15986 | Gap MAE (S1-T1 vs true): 0.15916 | Gap Consistency (S1-T1 vs pred gap): 0.00926
+Epoch 464|Train Loss: 15.3901| Vali Loss:2.3437
+Gap MAE (pred gap vs true): 0.15365 | Gap MAE (S1-T1 vs true): 0.15293 | Gap Consistency (S1-T1 vs pred gap): 0.00848
+Epoch 465|Train Loss: 15.6402| Vali Loss:2.3401
+Gap MAE (pred gap vs true): 0.16304 | Gap MAE (S1-T1 vs true): 0.16280 | Gap Consistency (S1-T1 vs pred gap): 0.00960
+Epoch 466|Train Loss: 15.6451| Vali Loss:2.2938
+Gap MAE (pred gap vs true): 0.15056 | Gap MAE (S1-T1 vs true): 0.14897 | Gap Consistency (S1-T1 vs pred gap): 0.00857
+Epoch 467|Train Loss: 15.5170| Vali Loss:2.0079
+Gap MAE (pred gap vs true): 0.15763 | Gap MAE (S1-T1 vs true): 0.15653 | Gap Consistency (S1-T1 vs pred gap): 0.01032
+Epoch 468|Train Loss: 15.5210| Vali Loss:2.2863
+Gap MAE (pred gap vs true): 0.15030 | Gap MAE (S1-T1 vs true): 0.14986 | Gap Consistency (S1-T1 vs pred gap): 0.00849
+Epoch 469|Train Loss: 15.6070| Vali Loss:2.1032
+Gap MAE (pred gap vs true): 0.15931 | Gap MAE (S1-T1 vs true): 0.15853 | Gap Consistency (S1-T1 vs pred gap): 0.00875
+Epoch 470|Train Loss: 15.5081| Vali Loss:2.1255
+Gap MAE (pred gap vs true): 0.15402 | Gap MAE (S1-T1 vs true): 0.15349 | Gap Consistency (S1-T1 vs pred gap): 0.00800
+Epoch 471|Train Loss: 15.4169| Vali Loss:2.1146
+[I 260518 00:24:31 main:770] MAE: 0.14829
+Gap MAE (pred gap vs true): 0.14829 | Gap MAE (S1-T1 vs true): 0.14800 | Gap Consistency (S1-T1 vs pred gap): 0.00734
+Epoch [471], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch471_mae0.14829.pth
+-------------------------------------------------------
+epoch: 470
+best_MAE: 0.14829
+Epoch 472|Train Loss: 15.2973| Vali Loss:2.0445
+Gap MAE (pred gap vs true): 0.14905 | Gap MAE (S1-T1 vs true): 0.14862 | Gap Consistency (S1-T1 vs pred gap): 0.00751
+Epoch 473|Train Loss: 15.3827| Vali Loss:2.1580
+Gap MAE (pred gap vs true): 0.15684 | Gap MAE (S1-T1 vs true): 0.15713 | Gap Consistency (S1-T1 vs pred gap): 0.00688
+Epoch 474|Train Loss: 15.5217| Vali Loss:2.2187
+[I 260518 00:24:58 main:770] MAE: 0.14789
+Gap MAE (pred gap vs true): 0.14789 | Gap MAE (S1-T1 vs true): 0.14708 | Gap Consistency (S1-T1 vs pred gap): 0.00812
+Epoch [474], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch474_mae0.14789.pth
+Epoch 475|Train Loss: 15.1405| Vali Loss:1.9669
+Gap MAE (pred gap vs true): 0.14932 | Gap MAE (S1-T1 vs true): 0.14895 | Gap Consistency (S1-T1 vs pred gap): 0.00871
+Epoch 476|Train Loss: 15.5956| Vali Loss:2.2337
+Gap MAE (pred gap vs true): 0.15094 | Gap MAE (S1-T1 vs true): 0.14975 | Gap Consistency (S1-T1 vs pred gap): 0.00943
+Epoch 477|Train Loss: 15.3452| Vali Loss:2.0567
+Gap MAE (pred gap vs true): 0.15542 | Gap MAE (S1-T1 vs true): 0.15512 | Gap Consistency (S1-T1 vs pred gap): 0.00869
+Epoch 478|Train Loss: 15.3114| Vali Loss:2.2448
+Gap MAE (pred gap vs true): 0.15736 | Gap MAE (S1-T1 vs true): 0.15802 | Gap Consistency (S1-T1 vs pred gap): 0.00773
+Epoch 479|Train Loss: 15.4463| Vali Loss:2.1465
+Gap MAE (pred gap vs true): 0.15097 | Gap MAE (S1-T1 vs true): 0.15055 | Gap Consistency (S1-T1 vs pred gap): 0.00850
+Epoch 480|Train Loss: 15.2690| Vali Loss:2.2541
+Gap MAE (pred gap vs true): 0.15848 | Gap MAE (S1-T1 vs true): 0.15726 | Gap Consistency (S1-T1 vs pred gap): 0.00978
+Epoch 481|Train Loss: 15.5689| Vali Loss:2.1783
+Gap MAE (pred gap vs true): 0.15171 | Gap MAE (S1-T1 vs true): 0.15164 | Gap Consistency (S1-T1 vs pred gap): 0.00854
+-------------------------------------------------------
+epoch: 480
+best_MAE: 0.14789
+Epoch 482|Train Loss: 15.2899| Vali Loss:2.4516
+Gap MAE (pred gap vs true): 0.16063 | Gap MAE (S1-T1 vs true): 0.15938 | Gap Consistency (S1-T1 vs pred gap): 0.01010
+Epoch 483|Train Loss: 15.5057| Vali Loss:2.1091
+Gap MAE (pred gap vs true): 0.14913 | Gap MAE (S1-T1 vs true): 0.14930 | Gap Consistency (S1-T1 vs pred gap): 0.00953
+Epoch 484|Train Loss: 15.5278| Vali Loss:2.2119
+Gap MAE (pred gap vs true): 0.16461 | Gap MAE (S1-T1 vs true): 0.16381 | Gap Consistency (S1-T1 vs pred gap): 0.00899
+Epoch 485|Train Loss: 15.5284| Vali Loss:2.1410
+Gap MAE (pred gap vs true): 0.15763 | Gap MAE (S1-T1 vs true): 0.15777 | Gap Consistency (S1-T1 vs pred gap): 0.00727
+Epoch 486|Train Loss: 15.3949| Vali Loss:2.2568
+Gap MAE (pred gap vs true): 0.16294 | Gap MAE (S1-T1 vs true): 0.16182 | Gap Consistency (S1-T1 vs pred gap): 0.00828
+Epoch 487|Train Loss: 15.9201| Vali Loss:2.2303
+[I 260518 00:26:55 main:770] MAE: 0.14448
+Gap MAE (pred gap vs true): 0.14448 | Gap MAE (S1-T1 vs true): 0.14369 | Gap Consistency (S1-T1 vs pred gap): 0.00843
+Epoch [487], Learning Rate: [0.0001]
+[Checkpoint] Saved best to: runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch487_mae0.14448.pth
+Epoch 488|Train Loss: 15.8067| Vali Loss:2.2773
+Gap MAE (pred gap vs true): 0.16045 | Gap MAE (S1-T1 vs true): 0.15928 | Gap Consistency (S1-T1 vs pred gap): 0.00825
+Epoch 489|Train Loss: 15.3756| Vali Loss:2.1685
+Gap MAE (pred gap vs true): 0.16784 | Gap MAE (S1-T1 vs true): 0.16659 | Gap Consistency (S1-T1 vs pred gap): 0.00833
+Epoch 490|Train Loss: 15.6219| Vali Loss:2.0983
+Gap MAE (pred gap vs true): 0.15745 | Gap MAE (S1-T1 vs true): 0.15629 | Gap Consistency (S1-T1 vs pred gap): 0.00923
+Epoch 491|Train Loss: 15.3064| Vali Loss:2.1478
+Gap MAE (pred gap vs true): 0.15078 | Gap MAE (S1-T1 vs true): 0.14983 | Gap Consistency (S1-T1 vs pred gap): 0.00913
+-------------------------------------------------------
+epoch: 490
+best_MAE: 0.14448
+Epoch 492|Train Loss: 15.3446| Vali Loss:2.1424
+Gap MAE (pred gap vs true): 0.16502 | Gap MAE (S1-T1 vs true): 0.16309 | Gap Consistency (S1-T1 vs pred gap): 0.01027
+Epoch 493|Train Loss: 15.3219| Vali Loss:2.0397
+Gap MAE (pred gap vs true): 0.14984 | Gap MAE (S1-T1 vs true): 0.14902 | Gap Consistency (S1-T1 vs pred gap): 0.00807
+Epoch 494|Train Loss: 15.2516| Vali Loss:2.1749
+Gap MAE (pred gap vs true): 0.15860 | Gap MAE (S1-T1 vs true): 0.15700 | Gap Consistency (S1-T1 vs pred gap): 0.00895
+Epoch 495|Train Loss: 15.2694| Vali Loss:2.1774
+Gap MAE (pred gap vs true): 0.16396 | Gap MAE (S1-T1 vs true): 0.16281 | Gap Consistency (S1-T1 vs pred gap): 0.00922
+Epoch 496|Train Loss: 15.3692| Vali Loss:2.0114
+Gap MAE (pred gap vs true): 0.15037 | Gap MAE (S1-T1 vs true): 0.14967 | Gap Consistency (S1-T1 vs pred gap): 0.00830
+Epoch 497|Train Loss: 15.2962| Vali Loss:2.3050
+Gap MAE (pred gap vs true): 0.16409 | Gap MAE (S1-T1 vs true): 0.16382 | Gap Consistency (S1-T1 vs pred gap): 0.00807
+Epoch 498|Train Loss: 15.5324| Vali Loss:2.1402
+Gap MAE (pred gap vs true): 0.15594 | Gap MAE (S1-T1 vs true): 0.15555 | Gap Consistency (S1-T1 vs pred gap): 0.00740
+Epoch 499|Train Loss: 15.4177| Vali Loss:2.1236
+Gap MAE (pred gap vs true): 0.15289 | Gap MAE (S1-T1 vs true): 0.15197 | Gap Consistency (S1-T1 vs pred gap): 0.00782
+Epoch 500|Train Loss: 15.4182| Vali Loss:2.0713
+Gap MAE (pred gap vs true): 0.15372 | Gap MAE (S1-T1 vs true): 0.15260 | Gap Consistency (S1-T1 vs pred gap): 0.00834
+Epoch 501|Train Loss: 15.3776| Vali Loss:2.1129
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch133_mae0.17452.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch7_mae0.47195.pth (+ 5 more)
+wandb: uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch133_mae0.17452.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch7_mae0.47195.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch12_mae0.34875.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch387_mae0.15136.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch1_mae1.03462.pth (+ 5 more)
+wandb: uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch133_mae0.17452.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch7_mae0.47195.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch12_mae0.34875.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch387_mae0.15136.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch50_mae0.20845.pth (+ 5 more)
+wandb: uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch12_mae0.34875.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch4_mae0.56049.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch435_mae0.14866.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch116_mae0.18311.pth; uploading runs/dft/model-ka_gnn_pool-avg_grid-1_layers-4_bs-128_lr-0.0001_seed-42/20260517-231244/iter-1/best_epoch10_mae0.40191.pth (+ 2 more)
+wandb: 
+wandb: Run history:
+wandb:             best_epoch ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▄▅▅▅▅▅▆▆▇▇▇██
+wandb:           best_gap_mae █▅▅▄▄▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                  epoch ▁▁▁▂▂▂▂▂▂▂▂▃▃▃▄▄▄▄▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇█
+wandb:                   iter ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:          iter_best_mae ▁
+wandb:                     lr ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   test_gap_consistency █▆▆▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    test_gap_mae_direct █▄▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: test_gap_mae_from_diff █▇▆▃▃▃▂▃▂▃▃▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▂▂▁▁▁▁▁▁▁▁
+wandb:               test_mae ██▅▄▄▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▂▃▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                    +11 ...
+wandb: 
+wandb: Run summary:
+wandb:             best_epoch 487
+wandb:           best_gap_mae 0.14448
+wandb:                  epoch 501
+wandb:                   iter 1
+wandb:          iter_best_mae 0.14448
+wandb:                     lr 0.0001
+wandb:   test_gap_consistency 0.00801
+wandb:    test_gap_mae_direct 0.15605
+wandb: test_gap_mae_from_diff 0.15553
+wandb:               test_mae 0.15547
+wandb:                    +11 ...
+wandb: 
+wandb: 🚀 View run run-dft-ka_gnn at: https://wandb.ai/yongkunyang11-peking-university/DFT_pretictor/runs/l0zoeqgq
+wandb: ⭐️ View project at: https://wandb.ai/yongkunyang11-peking-university/DFT_pretictor
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 51 other file(s)
+wandb: Find logs at: ./wandb/run-20260517_231242-l0zoeqgq/logs
+Gap MAE (pred gap vs true): 0.15605 | Gap MAE (S1-T1 vs true): 0.15553 | Gap Consistency (S1-T1 vs pred gap): 0.00801
+-------------------------------------------------------
+epoch: 500
+best_MAE: 0.14448
+the best result up to 1-loop is 0.1445.

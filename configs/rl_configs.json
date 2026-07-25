@@ -1,0 +1,43 @@
+{
+  "actor": "./pretrained_models/rl/best.pt",
+  "critic": "./pretrained_models/rl/best.pt",
+  "scaffolds": [
+    "[*:0]c1c2nc(c([*:1])c3ccc([nH]3)c([*:2])c3nc(c([*:3])c4ccc1[nH]4)C=C3)C=C2"
+  ],
+  "n_steps": 1000,
+  "learning_rate": 0.0001,
+  "batch_size": 128,
+  "randomize_scaffolds": false,
+  "output_dir": "./rl_runs",
+  "wandb": {
+    "project": "molecule-rl",
+    "run_name": "md-gd-baseline"
+  },
+  "learning_strategy": {
+    "name": "dap",
+    "parameters": {
+      "sigma": 120
+    }
+  },
+  "scoring_strategy": {
+    "name": "standard",
+    "scoring_function": {
+      "use_kan": true,
+      "weights": [
+        0.1,
+        0.3,
+        0.6
+
+      ],
+      "scale": 1.0,
+      "invalid_value": 0.0,
+      "model_path":"./data_preparation/prediction_model/pretrained_models/best.pth"
+    },
+    "diversity_filter": {
+      "name": "no_filter_with_penalty",
+      "minscore": 0.77,
+      "bucket_size": 25,
+      "minsimilarity": 0.4
+    }
+  }
+}
