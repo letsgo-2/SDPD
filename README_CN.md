@@ -8,6 +8,8 @@ GitHub：[https://github.com/letsgo-2/SDPD.git](https://github.com/letsgo-2/SDPD
 
 语言：[中文](README_CN.md) | [English](README_EN.md)
 
+智能体接口：[中文](AGENT_INTERFACE.md) | [English](AGENT_INTERFACE_EN.md)
+
 SDPD 使用 scaffold-conditioned DecoratorModel、KA-GNN 性质预测器和 DAP 强化学习进行光敏剂分子发现。仓库包含 prior 训练、三输出和十输出 KA-GNN 训练、reward、RL、采样、数据与结果分析代码。
 
 ## 1. 当前工作流概览

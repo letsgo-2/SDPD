@@ -8,4 +8,4 @@ GitHub: [https://github.com/letsgo-2/SDPD.git](https://github.com/letsgo-2/SDPD.
 
 - [English documentation](README_EN.md)
 - [中文文档](README_CN.md)
-- [Agent-facing model and parameter interface](AGENT_INTERFACE.md)
+- Agent interface: [English](AGENT_INTERFACE_EN.md) | [中文](AGENT_INTERFACE.md)

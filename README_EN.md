@@ -8,6 +8,8 @@ GitHub: [https://github.com/letsgo-2/SDPD.git](https://github.com/letsgo-2/SDPD.
 
 Languages: [中文](README_CN.md) | [English](README_EN.md)
 
+Agent interface: [English](AGENT_INTERFACE_EN.md) | [中文](AGENT_INTERFACE.md)
+
 SDPD combines a scaffold-conditioned DecoratorModel, KA-GNN property predictors, and Direct Augmented Likelihood (DAP) reinforcement learning for photosensitizer discovery. The repository contains prior training, three-output and ten-output KA-GNN training profiles, reward functions, RL, sampling, datasets, checkpoints, and analysis utilities.
 
 ## 1. System overview
@@ -620,6 +622,7 @@ SDPD/
 ├── draw_picture/
 ├── rl_runs/
 ├── AGENT_INTERFACE.md
+├── AGENT_INTERFACE_EN.md
 ├── README_CN.md
 └── README_EN.md
 ```
