@@ -1,0 +1,57 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.9.2"
+  },
+  "figure": "Fig. 7a, archived-set radar statistics",
+  "inputs": [
+    {
+      "path": "rl_runs/pic16_est_trend/diversity_memory_1.csv",
+      "sha256": "958112bfe6c6c65bf920aab4e62ca46ff531c381326449359468010c424682f9",
+      "bytes": 25326472,
+      "label": "RL",
+      "step_range": [
+        50,
+        499
+      ]
+    },
+    {
+      "path": "rl_runs/pic16_est_trend/random_sampling_results.csv",
+      "sha256": "1143b8f6e93ac53cb326862717d3aacaac2291b3cb87b10022385680a0dc4538",
+      "bytes": 25233126,
+      "label": "random sample",
+      "step_range": [
+        50,
+        499
+      ]
+    }
+  ],
+  "config": {
+    "path": "configs/radar.json",
+    "sha256": "9ffe06ae841a5b7b74b3f90cd3fb87dfc163658ce20dfc82be90a573b9c9dc71",
+    "bytes": 438
+  },
+  "script": {
+    "path": "draw_picture/fig7a_radar.py",
+    "sha256": "dfe378c55810db23546e4111a882b203958520351d93d82a15ccf6d6a4904b01",
+    "bytes": 3242
+  },
+  "metric_implementation": {
+    "path": "draw_picture/radar.py",
+    "sha256": "c00cb4e840659aedd64b7fe324e81527c8553ecb45d4fa60e05fe9a6fc2ce781",
+    "bytes": 15781
+  },
+  "rdkit_version": "2024.03.5",
+  "seed": 42,
+  "sample_size": 2048,
+  "assumed_batch_size": 128,
+  "radius": 2,
+  "fingerprint_bits": 2048,
+  "rng_order": [
+    "RL",
+    "random sample"
+  ],
+  "limitations": "Validity is conditional on a complete valid-sample log and the assumed generation budget."
+}

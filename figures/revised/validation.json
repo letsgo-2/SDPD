@@ -1,0 +1,14 @@
+{
+  "script_syntax": "passed",
+  "all_950_curve_rows_match_prior_audit_raw_scores": "passed",
+  "cumulative_dedup_and_missing_valid_step": "passed",
+  "regression_reference_example": "passed",
+  "30_metric_rows_independently_recomputed": "passed",
+  "test_points_per_target": 95,
+  "documentation_links": "passed",
+  "radar_metrics_match_prior_audit": "passed",
+  "script_hashes_match_manifests": "passed",
+  "svg_xml_and_editable_text": "passed",
+  "png_integrity": "passed",
+  "png_figure_count": 8
+}
