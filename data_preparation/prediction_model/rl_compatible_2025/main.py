@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Created on Sat Jan 20 15:08:37 2024
-
-@author: longlee
-"""
 
 import torch.nn as nn
 import torch
